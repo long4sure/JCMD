@@ -42,6 +42,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
 
+  <!-- Consent + analytics plumbing: local file, dormant (ANALYTICS_ENABLED = false), loads nothing external -->
+  <script src="js/analytics.js" defer></script>
+
   <style>
     /* ── RESET & TOKENS ── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -458,11 +461,11 @@
     .footer-name { font-size: 14px; font-weight: 700; }
     .footer-name span { color: var(--blue); }
     .footer-links { display: flex; gap: 1.2rem; flex-wrap: wrap; }
-    .footer-links button {
+    .footer-links button, .footer-links a {
       background: none; border: none; cursor: pointer; color: var(--muted);
       font-size: 12px; font-weight: 500; transition: color 0.2s;
     }
-    .footer-links button:hover { color: var(--blue); }
+    .footer-links button:hover, .footer-links a:hover { color: var(--blue); }
     .footer-copy { font-size: 11px; color: var(--hint); font-weight: 500; }
 
     /* ── REVEAL ANIMATIONS ── */
@@ -530,6 +533,7 @@
       .contact-item a { display: inline-block; padding: 12px 0; margin: -12px 0; }
       .footer-links { gap: 0 0.25rem; }
       .footer-links button { min-height: 44px; padding: 0 8px; }
+      .footer-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; }
     }
     /* Small labels: nudge up from 10px so they stay readable on phones and tablets */
     @media (max-width: 860px) {
@@ -539,8 +543,28 @@
       .step-card { gap: 12px; padding: 14px; }
       .step-art { width: 76px; }
     }
+    /* ── MOTION POLISH: only for visitors who haven't asked for reduced motion ── */
+    @media (prefers-reduced-motion: no-preference) {
+      /* Card preview icon rises slightly with the card it belongs to */
+      .card-preview > i { transition: transform 0.45s var(--ease-b); }
+      .project-card:hover .card-preview > i { transform: translateY(-3px) scale(1.06); }
+      /* Arrow and external-link nudges on hover, so links feel like they go somewhere */
+      .btn .arrow, .form-submit .arrow, .btn .ti-external-link {
+        display: inline-block; transition: transform 0.25s var(--ease);
+      }
+      .btn:hover .arrow, .form-submit:hover:not(:disabled) .arrow { transform: translateX(3px); }
+      .btn:hover .ti-external-link { transform: translate(1.5px, -1.5px); }
+      /* Step illustrations lift a touch with their card */
+      .step-art { transition: transform 0.45s var(--ease-b); }
+      .step-card:hover .step-art { transform: translateY(-3px); }
+    }
+
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.1ms !important; }
+      /* One near-instant pass: infinite loops (hero float, blobs, badge pulse) must stop, not flicker */
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+        animation-delay: 0s !important; transition-duration: 0.1ms !important; transition-delay: 0s !important;
+      }
       html { scroll-behavior: auto; }
     }
   </style>
@@ -595,7 +619,7 @@
         </p>
         <div class="hero-btns">
           <button onclick="scrollToSection('live')" class="btn btn-blue"><i class="ti ti-world"></i> View Live Projects</button>
-          <button onclick="scrollToSection('contact')" class="btn btn-ghost">Get in Touch →</button>
+          <button onclick="scrollToSection('contact')" class="btn btn-ghost">Get in Touch <span class="arrow" aria-hidden="true">→</span></button>
         </div>
       </div>
 
@@ -918,7 +942,7 @@
           <div class="card-title">Cortado Coffee</div>
           <div class="card-desc">Warm editorial styling with custom SVG components, responsive menu structures, marquees, and dynamic contact sections.</div>
           <div class="card-actions">
-            <a href="templates/brew-co/index.html" target="_blank" class="btn btn-ghost">Launch Demo →</a>
+            <a href="templates/brew-co/index.html" target="_blank" class="btn btn-ghost">Launch Demo <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -937,7 +961,7 @@
           <div class="card-title">Long &amp; Polished</div>
           <div class="card-desc">Elegant high-contrast serif layout with asymmetric cards, services rosters, salon galleries, and customer testimonials.</div>
           <div class="card-actions">
-            <a href="templates/shear-style/index.html" target="_blank" class="btn btn-ghost">Launch Demo →</a>
+            <a href="templates/shear-style/index.html" target="_blank" class="btn btn-ghost">Launch Demo <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -956,7 +980,7 @@
           <div class="card-title">Misa's Corner</div>
           <div class="card-desc">Vibrant neighborhood retail vibe with product catalogs, promo sections, opening hours, and localized domain options.</div>
           <div class="card-actions">
-            <a href="templates/corner-bites/index.html" target="_blank" class="btn btn-ghost">Launch Demo →</a>
+            <a href="templates/corner-bites/index.html" target="_blank" class="btn btn-ghost">Launch Demo <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -975,7 +999,7 @@
           <div class="card-title">Long Live Showcase</div>
           <div class="card-desc">Dark cinematic layout for media artists with audio showcases, show calendars, video features, and discographies.</div>
           <div class="card-actions">
-            <a href="templates/music-artist/index.html" target="_blank" class="btn btn-ghost">Launch Demo →</a>
+            <a href="templates/music-artist/index.html" target="_blank" class="btn btn-ghost">Launch Demo <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -1054,7 +1078,7 @@
             <label class="form-label" for="q-message">Tell JCMD about your needs</label>
             <textarea class="form-textarea" id="q-message" name="message" placeholder="Describe what you need, your business type, or any questions you have."></textarea>
           </div>
-          <button class="form-submit" type="submit" id="q-submit">Send Inquiry →</button>
+          <button class="form-submit" type="submit" id="q-submit">Send Inquiry <span class="arrow" aria-hidden="true">→</span></button>
           <p class="form-status" id="q-status"></p>
         </form>
       </div>
@@ -1073,6 +1097,7 @@
       <button onclick="scrollToSection('erp')">ERP Systems</button>
       <button onclick="scrollToSection('templates')">Templates</button>
       <button onclick="scrollToSection('contact')">Contact</button>
+      <a href="privacy.html">Privacy</a>
     </div>
     <div class="footer-copy">© 2026 JCMD · Calamba City, Laguna</div>
   </footer>
@@ -1112,21 +1137,34 @@
     };
 
     /* ── REVEAL ON SCROLL ── */
+    // Elements that come into view together cascade in reading order (60ms apart, capped at 0.48s),
+    // so a row of cards fills in left to right. No stagger when reduced motion is requested.
+    const motionOK = window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
     const revealObs = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const el  = entry.target;
-          const idx = parseInt(el.dataset.idx || 0);
-          el.style.transitionDelay = (idx * 0.06) + 's';
-          requestAnimationFrame(() => el.classList.add('visible'));
-          revealObs.unobserve(el);
-        }
+      const entering = entries.filter(e => e.isIntersecting)
+        .sort((a, b) => (a.boundingClientRect.top - b.boundingClientRect.top) || (a.boundingClientRect.left - b.boundingClientRect.left));
+      entering.forEach((entry, i) => {
+        const el = entry.target;
+        el.style.transitionDelay = motionOK ? Math.min(i * 0.06, 0.48) + 's' : '0s';
+        requestAnimationFrame(() => el.classList.add('visible'));
+        revealObs.unobserve(el);
+        // Clear the delay once revealed, so hover transitions on cards respond instantly
+        el.addEventListener('transitionend', () => { el.style.transitionDelay = ''; }, { once: true });
       });
     }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
 
-    document.querySelectorAll('.reveal, .reveal-s, .reveal-l').forEach((el, i) => {
-      el.dataset.idx = i % 5;
-      revealObs.observe(el);
+    document.querySelectorAll('.reveal, .reveal-s, .reveal-l').forEach(el => revealObs.observe(el));
+
+    /* ── ANALYTICS HOOKS (no-ops until js/analytics.js is enabled and the visitor accepts) ── */
+    const track = (name, data) => window.JCMDAnalytics && window.JCMDAnalytics.trackEvent(name, data);
+    document.addEventListener('click', e => {
+      const link = e.target.closest('.card-actions a');
+      if (!link) return;
+      const card = link.closest('.project-card');
+      track('project_link_click', {
+        project: card ? card.querySelector('.card-title').textContent.trim() : '',
+        href: link.getAttribute('href'),
+      });
     });
 
     /* ── CONTACT FORM ── */
@@ -1159,6 +1197,7 @@
         });
         if (res.ok) {
           setStatus("Message sent! I'll get back to you within 24 hours.", 'success');
+          track('inquiry_submitted', { project_type: type }); // project type only, never personal details
           form.reset();
         } else {
           const json = await res.json().catch(() => ({}));
@@ -1170,7 +1209,7 @@
       }
 
       submitBtn.disabled    = false;
-      submitBtn.textContent = 'Send Inquiry →';
+      submitBtn.innerHTML   = 'Send Inquiry <span class="arrow" aria-hidden="true">→</span>';
     });
 
     function setStatus(msg, type) {

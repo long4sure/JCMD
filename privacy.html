@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy policy — JCMD</title>
+  <meta name="description" content="How jcmd.online handles your information: no analytics, no tracking cookies, and inquiry form messages delivered by email through Formspree.">
+  <meta name="author" content="JCMD">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#4A90D9">
+  <link rel="canonical" href="https://jcmd.online/privacy">
+
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="js/analytics.js" defer></script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    img { display: block; max-width: 100%; height: auto; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    button { font-family: inherit; font-size: inherit; color: inherit; }
+
+    :root {
+      --bg:          #EBF2FA;
+      --surface:     #FFFFFF;
+      --border:      #E8E8E5;
+      --border-hover:#D5D5D0;
+      --text:        #1A1A1A;
+      --muted:       #6B6B68;
+      --hint:        #ADADAA;
+      --blue:        #4A90D9;
+      --blue-dim:    rgba(74, 144, 217, 0.08);
+      --blue-hover:  #357ABD;
+      --ease:        cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-b:      cubic-bezier(0.34, 1.56, 0.64, 1);
+      --nav-h:       64px;
+      --px:          3rem;
+    }
+
+    html { scrollbar-width: thin; scrollbar-color: var(--blue) var(--bg); }
+    body {
+      background: linear-gradient(180deg, #F5F9FD 0%, #EBF2FA 100%) no-repeat;
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: 'Inter', sans-serif; font-size: 15px; line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAV (same look as the home page) ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 500;
+      height: var(--nav-h);
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 0 var(--px);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; }
+    .nav-logo {
+      width: 36px; height: 36px; border-radius: 8px; object-fit: contain;
+      transition: transform 0.3s var(--ease-b);
+    }
+    .nav-brand:hover .nav-logo { transform: scale(1.06); }
+    .nav-name { font-size: 16px; font-weight: 800; letter-spacing: -0.02em; }
+    .nav-name span { color: var(--blue); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      padding: 10px 18px; border-radius: 8px; min-height: 40px;
+      font-size: 13px; font-weight: 600; cursor: pointer;
+      border: 1px solid var(--border); background: transparent; color: var(--muted);
+      transition: all 0.2s var(--ease);
+    }
+    .btn:hover { color: var(--text); background: rgba(0,0,0,0.03); border-color: var(--border-hover); }
+    .btn-blue { background: var(--blue); border-color: var(--blue); color: #FFF; }
+    .btn-blue:hover { background: var(--blue-hover); border-color: var(--blue-hover); color: #FFF; }
+    .btn:focus-visible, a:focus-visible { outline: 3px solid rgba(74,144,217,0.35); outline-offset: 2px; }
+    .btn .arrow { display: inline-block; transition: transform 0.25s var(--ease); }
+
+    /* ── PAGE ── */
+    main {
+      max-width: 760px; margin: 0 auto;
+      padding: calc(var(--nav-h) + 3.5rem) var(--px) 4.5rem;
+    }
+    .section-label {
+      font-size: 11px; font-weight: 600; color: var(--blue);
+      text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 42px); font-weight: 800;
+      line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 0.9rem;
+    }
+    h1 span { color: var(--blue); }
+    .lede { font-size: 15px; color: var(--muted); line-height: 1.7; max-width: 600px; }
+    .updated {
+      display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1.3rem;
+      background: var(--blue-dim); border: 1px solid rgba(74,144,217,0.2);
+      padding: 4px 12px; border-radius: 20px;
+      font-size: 12px; font-weight: 600; color: var(--blue);
+    }
+
+    .summary {
+      margin: 2.4rem 0 2.8rem; padding: 22px 24px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    }
+    .summary h2 { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 12px; }
+    .summary ul { display: grid; gap: 8px; }
+    .summary li { position: relative; padding-left: 22px; font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .summary li::before {
+      content: ""; position: absolute; left: 2px; top: 0.6em;
+      width: 8px; height: 8px; border-radius: 50%; background: var(--blue);
+    }
+    .summary strong { color: var(--text); font-weight: 600; }
+
+    .policy section { padding: 1.6rem 0; border-top: 1px solid var(--border); }
+    .policy h2 { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 0.6rem; }
+    .policy p, .policy li { font-size: 14px; color: var(--muted); line-height: 1.75; }
+    .policy p + p, .policy p + ul, .policy ul + p { margin-top: 0.75rem; }
+    .policy ul { display: grid; gap: 6px; }
+    .policy li { position: relative; padding-left: 18px; }
+    .policy li::before { content: "–"; position: absolute; left: 0; color: var(--hint); }
+    .policy strong { color: var(--text); font-weight: 600; }
+    .policy a:not(.btn), .summary a { color: var(--blue); font-weight: 600; }
+    .policy a:not(.btn):hover, .summary a:hover { text-decoration: underline; text-underline-offset: 2px; }
+    .fields { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 0.75rem; }
+    .field {
+      font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 6px;
+      background: var(--surface); border: 1px solid var(--border); color: var(--text);
+    }
+
+    .consent-box {
+      margin-top: 1rem; padding: 16px 18px; border-radius: 12px;
+      background: var(--surface); border: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+    }
+    .consent-box[hidden] { display: none; }
+    .consent-box p { flex: 1 1 220px; margin: 0 !important; }
+
+    .disclaimer {
+      margin-top: 2rem; padding: 16px 18px; border-radius: 12px;
+      background: var(--blue-dim); border: 1px solid rgba(74,144,217,0.2);
+      font-size: 13px; color: var(--text); line-height: 1.6;
+    }
+    .back { margin-top: 2.4rem; }
+
+    /* ── FOOTER (same as the home page) ── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem var(--px);
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 1rem; background: var(--surface);
+    }
+    .footer-brand { display: flex; align-items: center; gap: 8px; }
+    .footer-logo { width: 26px; height: 26px; border-radius: 6px; object-fit: contain; }
+    .footer-name { font-size: 14px; font-weight: 700; }
+    .footer-name span { color: var(--blue); }
+    .footer-links { display: flex; gap: 1.2rem; flex-wrap: wrap; }
+    .footer-links a { color: var(--muted); font-size: 12px; font-weight: 500; transition: color 0.2s; }
+    .footer-links a:hover, .footer-links a[aria-current] { color: var(--blue); }
+    .footer-copy { font-size: 11px; color: var(--hint); font-weight: 500; }
+
+    /* ── Polish (motion only when the visitor hasn't asked for less) ── */
+    @media (prefers-reduced-motion: no-preference) {
+      .page-in { animation: fadeUp 0.7s var(--ease) both; }
+      .page-in-2 { animation-delay: 0.08s; }
+      .page-in-3 { animation-delay: 0.16s; }
+      @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+      .btn:hover .arrow.left { transform: translateX(-3px); }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) { :root { --px: 2rem; } }
+    @media (max-width: 640px) {
+      :root { --px: 1.2rem; }
+      main { padding: calc(var(--nav-h) + 2.2rem) var(--px) 3.5rem; }
+      .summary { padding: 18px; margin: 2rem 0 2.2rem; }
+      .policy h2 { font-size: 17px; }
+      footer { flex-direction: column; text-align: center; }
+      .footer-links { justify-content: center; max-width: 300px; margin: 0 auto; }
+    }
+    @media (max-width: 640px), (pointer: coarse) {
+      .btn { min-height: 44px; }
+      .footer-links { gap: 0 0.25rem; }
+      .footer-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; }
+    }
+    @media (max-width: 420px) {
+      .nav-back-text { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-brand" href="index.html" aria-label="JCMD home">
+      <img class="nav-logo" src="assets/logo-128.png" srcset="assets/logo-128.png 128w, assets/logo-256.png 256w" sizes="36px" width="36" height="36" alt="JCMD Logo">
+      <span class="nav-name">JC<span>MD</span></span>
+    </a>
+    <a class="btn" href="index.html"><span class="arrow left" aria-hidden="true">←</span> <span>Back<span class="nav-back-text"> to home</span></span></a>
+  </nav>
+
+  <main>
+    <header class="page-in">
+      <p class="section-label">Privacy</p>
+      <h1>Privacy <span>policy.</span></h1>
+      <p class="lede">How jcmd.online handles your information, in plain language. The short answer: very little is collected, and only when you choose to send it.</p>
+      <p class="updated">Last updated: 16 December 2026</p>
+    </header>
+
+    <div class="summary page-in page-in-2">
+      <h2>The short version</h2>
+      <ul>
+        <li><strong>No analytics and no tracking cookies.</strong> This site doesn't count, profile or follow visitors.</li>
+        <li>The only personal information collected is what you type into the <strong>inquiry form</strong>, and only when you press Send.</li>
+        <li>Inquiries are delivered to JCMD by email through <strong>Formspree</strong>, a form service.</li>
+        <li>Your information is <strong>never sold</strong>, and you can ask for your inquiry to be deleted at any time.</li>
+      </ul>
+    </div>
+
+    <div class="policy page-in page-in-3">
+      <section>
+        <h2>Who runs this site</h2>
+        <p>jcmd.online is a personal, open-source project by JCMD, based in Calamba City, Laguna, Philippines. If you have a question about this policy, use the contact details at the end of this page.</p>
+      </section>
+
+      <section>
+        <h2>What information is collected</h2>
+        <p>Only what you enter in the <a href="index.html#contact">project inquiry form</a> on the home page, and only when you submit it. Nothing you type is saved or sent before you press <strong>Send Inquiry</strong>. The form asks for:</p>
+        <div class="fields" aria-label="Form fields">
+          <span class="field">Name</span>
+          <span class="field">Phone / Viber</span>
+          <span class="field">Email address</span>
+          <span class="field">Business name (optional)</span>
+          <span class="field">Type of project</span>
+          <span class="field">Message (optional)</span>
+        </div>
+        <p>This information is used for one thing: to read and reply to your inquiry.</p>
+      </section>
+
+      <section>
+        <h2>How the inquiry form is processed</h2>
+        <p>The form is handled by <a href="https://formspree.io/" target="_blank" rel="noopener">Formspree</a>, a third-party form service. When you submit it, your entries go to Formspree, which passes them on to JCMD by email. Formspree acts as the processor for this and may keep a copy of submissions under its own privacy policy, which you can read on its website.</p>
+        <p>Once your inquiry arrives, it sits in JCMD's email inbox.</p>
+      </section>
+
+      <section>
+        <h2>Analytics</h2>
+        <p>This site currently uses <strong>no analytics</strong>. There are no tracking cookies, no advertising pixels, and no visitor counters.</p>
+        <p>If analytics is ever added, you will be asked first, with a clear choice to accept or decline. Nothing will be measured before you accept, and this page will be updated to say exactly what is collected.</p>
+        <div class="consent-box" data-consent-controls hidden>
+          <p>Your analytics choice on this browser: <strong data-consent-status>not chosen yet</strong></p>
+          <button type="button" class="btn" data-consent-set="declined">Decline</button>
+          <button type="button" class="btn btn-blue" data-consent-set="accepted">Accept</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>Cookies and browser storage</h2>
+        <p>This site sets <strong>no cookies</strong>.</p>
+        <ul>
+          <li><strong>Consent choice:</strong> the site can store one small value in your browser's local storage, which is your answer to an analytics consent question. That question only appears if analytics is ever added. Today nothing is stored.</li>
+          <li><strong>ERP and POS demos:</strong> anything you enter in the demos (sales, stock, contacts) stays in your own browser's local storage on your device. It is never sent to JCMD or anyone else. Clearing this site's data in your browser removes it.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Services this site relies on</h2>
+        <p>Like any website, loading these pages involves a few outside services. They see standard request details such as your IP address and browser type. JCMD does not receive this data.</p>
+        <ul>
+          <li><strong>GitHub Pages</strong> hosts the site, and GitHub may keep server logs for security and operations.</li>
+          <li><strong>Google Fonts</strong> serves the Inter typeface.</li>
+          <li><strong>jsDelivr</strong> serves the icon set used on the home page.</li>
+        </ul>
+        <p>Links to live projects, templates, Facebook and GitHub take you to other sites, where their own privacy policies apply.</p>
+      </section>
+
+      <section>
+        <h2>No selling or sharing</h2>
+        <p>Your information is never sold, rented or shared for marketing. It is only shared with Formspree, as described above, to deliver your inquiry.</p>
+      </section>
+
+      <section>
+        <h2>Keeping and deleting your inquiry</h2>
+        <p>Inquiries are kept only as long as needed to reply and follow up. To have yours deleted, or to see what was received, get in touch using any of these:</p>
+        <ul>
+          <li>Email: <a href="mailto:jeromemisa2020@gmail.com">jeromemisa2020@gmail.com</a></li>
+          <li>Facebook: <a href="https://www.facebook.com/jeromemisa2020/" target="_blank" rel="noopener">message JCMD on Facebook</a></li>
+          <li>GitHub: <a href="https://github.com/long4sure" target="_blank" rel="noopener">github.com/long4sure</a></li>
+        </ul>
+        <p>JCMD will delete the email and the copy held in Formspree.</p>
+      </section>
+
+      <section>
+        <h2>Changes to this policy</h2>
+        <p>If anything here changes, for example if analytics is added, this page will be updated and the "Last updated" date above will change.</p>
+      </section>
+
+      <p class="disclaimer">This is a plain-language policy for a personal open-source project, not legal advice.</p>
+
+      <div class="back">
+        <a class="btn btn-blue" href="index.html"><span class="arrow left" aria-hidden="true">←</span> Back to home</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <a class="footer-brand" href="index.html" aria-label="JCMD home">
+      <img class="footer-logo" src="assets/logo-128.png" srcset="assets/logo-128.png 128w, assets/logo-256.png 256w" sizes="26px" width="26" height="26" alt="JCMD">
+      <span class="footer-name">JC<span>MD</span></span>
+    </a>
+    <div class="footer-links">
+      <a href="index.html#about">About</a>
+      <a href="index.html#live">Live Projects</a>
+      <a href="index.html#erp">ERP Systems</a>
+      <a href="index.html#templates">Templates</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+    </div>
+    <div class="footer-copy">© 2026 JCMD · Calamba City, Laguna</div>
+  </footer>
+
+</body>
+</html>
