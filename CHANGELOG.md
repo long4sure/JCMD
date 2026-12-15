@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- `assets/logo-256.png`: a retina (2×) logo made from the original 1254px source, trimmed and padded exactly like `logo-128.png`. The nav and footer logos in `index.html` and the logo on `404.html` now offer both sizes through `srcset` and `sizes`, so the browser picks the smallest file that is sharp enough at each screen density. Display sizes are unchanged.
 - `LICENSE`: the MIT License, "Copyright (c) 2026 JCMD (long4sure)". The code was already public, but with no license it was legally all rights reserved. With MIT, the site's "open source" and "free to use and build on" wording is accurate.
 - "About JCMD" section in `index.html`, between the hero and Live Projects. It has a short intro to JCMD and a four-step "How JCMD helps" row: Pick a tool, Free and offline, Made for local business, and Open source. "About" links were added to the desktop nav, mobile nav and footer.
 - Step illustrations for the About section: `assets/illustrations/step-pick.svg`, `step-offline.svg`, `step-local.svg` and `step-open.svg`. They are original SVGs that reuse the register, storefront, offline-badge and code motifs.
@@ -21,6 +22,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `assets/illustrations/hero-dashboard.svg`: an original hero illustration in the brand palette (blue `#4A90D9`, navy and gold from the logo). It shows a sales dashboard, a POS receipt, a storefront and a "works offline" badge.
 
 ### Changed
+- Contact form inputs in `index.html`: added the standard `appearance: none` next to `-webkit-appearance: none`. This clears the CSS lint warning and is spec-compliant.
+- About intro wording, which no longer leaves a single word on the last line at desktop widths. It now ends "Everything here is made by JCMD, shared openly, and built while learning along the way." The final three words are kept together, and the paragraph uses `text-wrap: pretty`.
 - `og:image` and `twitter:image` now point to the 1200×630 `assets/og-image.png` (with matching width, height, type and alt text) in place of the square logo. The placeholder TODO in the page head has been removed.
 - `README.md`: the ERP demos are now described accurately. All four run offline on a `localStorage` mock (`js/supabase.js`) with no real backend; they don't need a Supabase project. Added `404.html`, `CHANGELOG.md` and a `/docs` section to the file list.
 - `index.html`: renamed the coffee demo card from "CafePOS" to "BrewBooks" to match the demo's own name. The "Free ERP · Cafe POS" category tag is unchanged.

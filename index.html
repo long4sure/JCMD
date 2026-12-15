@@ -269,6 +269,7 @@
     .about-intro {
       font-size: 15px; color: var(--muted); line-height: 1.75;
       max-width: 680px; margin-bottom: 3rem;
+      text-wrap: pretty;
     }
     .about-intro strong { color: var(--text); font-weight: 600; }
     .steps-title {
@@ -419,7 +420,7 @@
     .form-input, .form-textarea, .form-select {
       width: 100%; background: var(--bg); border: 1px solid var(--border);
       color: var(--text); font-size: 13px; border-radius: 8px;
-      padding: 10px 14px; outline: none; transition: all 0.2s; -webkit-appearance: none;
+      padding: 10px 14px; outline: none; transition: all 0.2s; -webkit-appearance: none; appearance: none;
     }
     .form-input::placeholder, .form-textarea::placeholder { color: var(--hint); }
     .form-input:focus, .form-textarea:focus, .form-select:focus {
@@ -529,7 +530,7 @@
   <!-- ══ NAV ══ -->
   <nav id="main-nav">
     <div class="nav-brand" onclick="scrollToSection('home')">
-      <img class="nav-logo" src="assets/logo-128.png" width="36" height="36" alt="JCMD Logo">
+      <img class="nav-logo" src="assets/logo-128.png" srcset="assets/logo-128.png 128w, assets/logo-256.png 256w" sizes="36px" width="36" height="36" alt="JCMD Logo">
       <span class="nav-name">JC<span>MD</span></span>
     </div>
     <div class="nav-links">
@@ -592,7 +593,7 @@
     <p class="section-label reveal">About JCMD</p>
     <h2 class="section-title reveal">Free tools for the small businesses down the street.</h2>
     <p class="about-intro reveal">
-      JCMD is a young, open-source initiative from <strong>Calamba City, Laguna</strong>. It builds free, offline-capable business tools — POS registers and simple ERP dashboards — and clean websites for the shops that keep neighbourhoods running: <strong>sari-sari stores, karinderyas, cafés and salons</strong>. Everything on this page is made by JCMD and shared openly, built while learning along the way.
+      JCMD is a young, open-source initiative from <strong>Calamba City, Laguna</strong>. It builds free, offline-capable business tools — POS registers and simple ERP dashboards — and clean websites for the shops that keep neighbourhoods running: <strong>sari-sari stores, karinderyas, cafés and salons</strong>. Everything here is made by JCMD, shared openly, and built while learning along&nbsp;the&nbsp;way.
     </p>
 
     <h3 class="steps-title reveal">How JCMD helps</h3>
@@ -1043,7 +1044,7 @@
   <!-- ══ FOOTER ══ -->
   <footer>
     <div class="footer-brand">
-      <img class="footer-logo" src="assets/logo-128.png" width="26" height="26" alt="JCMD">
+      <img class="footer-logo" src="assets/logo-128.png" srcset="assets/logo-128.png 128w, assets/logo-256.png 256w" sizes="26px" width="26" height="26" alt="JCMD">
       <span class="footer-name">JC<span>MD</span></span>
     </div>
     <div class="footer-links">
