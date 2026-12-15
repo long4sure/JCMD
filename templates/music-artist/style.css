@@ -470,7 +470,7 @@ nav.scrolled { border-color: var(--border); background: rgba(6,6,8,0.95); }
   width: 100%; background: rgba(255,255,255,0.03); border: 1px solid var(--border);
   color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 1rem;
   padding: 0.72rem 0.9rem; outline: none;
-  transition: border-color 0.25s, background 0.25s, box-shadow 0.25s; -webkit-appearance: none;
+  transition: border-color 0.25s, background 0.25s, box-shadow 0.25s; -webkit-appearance: none; appearance: none;
 }
 .form-input::placeholder, .form-textarea::placeholder { color: var(--muted); }
 .form-input:focus, .form-textarea:focus, .form-select:focus { border-color: var(--red); background: rgba(255,45,85,0.03); box-shadow: 0 0 0 3px rgba(255,45,85,0.07); }
