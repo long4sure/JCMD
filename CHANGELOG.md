@@ -1,0 +1,20 @@
+# Changelog
+
+All notable changes to the JCMD site are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+- `404.html`: a branded "Page not found" page that matches the main site. GitHub Pages serves it automatically for unknown URLs.
+- `CHANGELOG.md`: this file.
+
+### Changed
+- `README.md`: the ERP demos are now described accurately. All four run offline on a `localStorage` mock (`js/supabase.js`) with no real backend; they don't need a Supabase project. Added `404.html`, `CHANGELOG.md` and a `/docs` section to the file list.
+- `index.html`: renamed the coffee demo card from "CafePOS" to "BrewBooks" to match the demo's own name. The "Free ERP · Cafe POS" category tag is unchanged.
+- Moved the reference SQL schemas into `docs/`: `schema.sql` → `docs/schema.sql` and `demos/brew-and-bean/brew-and-bean-schema.sql` → `docs/brew-and-bean-schema.sql`. Neither is loaded by the site.
+
+### Removed
+- `css/portfolio.css` and `js/portfolio.js`: leftovers from an earlier version of the home page. No page loaded them; `index.html` keeps its styles and scripts inline.

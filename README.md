@@ -9,7 +9,7 @@ JCMD is an open-source passion project based in Calamba City, Laguna. A young, e
 ## What's in this repo
 
 ### `/demos` — Free ERP & POS Simulators
-Simulated ERP dashboards that intercept database calls with browser local storage, running completely offline.
+Simulated ERP dashboards that keep all their data in the browser's `localStorage`. There is no real backend: each demo loads with sample data, runs completely offline, and any changes you make stay in your own browser.
 
 | Demo | Description |
 |---|---|
@@ -30,15 +30,19 @@ Handcrafted business website templates deployed via GitHub Pages or Netlify at z
 
 ### `/css` — Shared Styles
 - `css/style.css` — Shared ERP dashboard styles (sidebar, mobile header, drawer, modals, POS layout)
-- `css/portfolio.css` — Main portfolio page styles
 
 ### `/js` — Shared Scripts
-- `js/supabase.js` — Supabase auth helpers used by the live ERP demos
-- `js/portfolio.js` — Portfolio page animations and interactions
+- `js/supabase.js` — Offline mock database for KarindERP, StoreERP and BrewBooks. It stands in for a Supabase-style client (`sb.from(...)`) but reads and writes `localStorage`, seeds sample data, and fakes sign-in (any login works). Also holds shared UI helpers (modals, toasts, formatting).
 
 ### Root files
-- `index.html` — Main JCMD portfolio page
-- `schema.sql` — Supabase database schema for the live ERP demos
+- `index.html` — Main JCMD portfolio page (styles and scripts are inline)
+- `404.html` — Not-found page, served automatically by GitHub Pages
+- `CHANGELOG.md` — Release notes
+
+### `/docs` — Reference SQL schemas
+Not used by the live demos, which run on the `localStorage` mock. Kept as documentation of what a real backend would look like.
+- `docs/schema.sql` — Supabase schema for KarindERP, StoreERP and BrewBooks
+- `docs/brew-and-bean-schema.sql` — PostgreSQL schema for the Brew & Bean admin
 
 ---
 
@@ -46,8 +50,7 @@ Handcrafted business website templates deployed via GitHub Pages or Netlify at z
 
 - Pure HTML, Vanilla CSS, and JavaScript — no frameworks, no build tools
 - [Tabler Icons](https://tabler.io/icons) webfont for all UI icons
-- [Supabase](https://supabase.com) for auth and database on the live ERP demos
-- Browser `localStorage` mock client for the Brew & Bean offline simulator
+- Browser `localStorage` for all ERP demo data. No server, database or account needed
 - GitHub Pages / Netlify for free static hosting
 
 ---
@@ -60,7 +63,7 @@ No build step required. Open any HTML file directly in a browser, or serve the r
 npx serve .
 ```
 
-The Brew & Bean demo runs fully offline via localStorage. The other ERP demos (KarindERP, StoreERP, BrewBooks) require a Supabase project with the tables defined in `schema.sql`.
+All four ERP demos run fully offline via `localStorage`, with no backend setup. To reset a demo to its sample data, clear the site's local storage in your browser's dev tools.
 
 ---
 

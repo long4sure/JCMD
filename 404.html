@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found — JCMD</title>
+  <meta name="robots" content="noindex">
+
+  <!-- Absolute paths: GitHub Pages serves this page at whatever URL was missed, at any depth -->
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+  <link rel="apple-touch-icon" href="/assets/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    a { text-decoration: none; color: inherit; }
+
+    :root {
+      --surface:     #FFFFFF;
+      --border:      #E8E8E5;
+      --border-hover:#D5D5D0;
+      --text:        #1A1A1A;
+      --muted:       #6B6B68;
+      --hint:        #ADADAA;
+      --blue:        #4A90D9;
+      --blue-dim:    rgba(74, 144, 217, 0.08);
+      --blue-hover:  #357ABD;
+      --ease:        cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 2rem 1.2rem;
+      background: linear-gradient(180deg, #F5F9FD 0%, #EBF2FA 100%) no-repeat;
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: 'Inter', sans-serif; font-size: 15px; line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      position: relative; overflow-x: hidden;
+    }
+
+    .blob {
+      position: absolute; border-radius: 50%; filter: blur(120px);
+      pointer-events: none; opacity: 0.45; z-index: -1;
+    }
+    .blob-1 { width: 460px; height: 460px; top: -8%; left: 5%;
+      background: radial-gradient(circle, rgba(74,144,217,0.15) 0%, transparent 70%); }
+    .blob-2 { width: 380px; height: 380px; bottom: 0; right: 5%;
+      background: radial-gradient(circle, rgba(168,85,247,0.1) 0%, transparent 70%); }
+
+    .brand { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 2.5rem; }
+    .brand img { width: 44px; height: 44px; border-radius: 10px; object-fit: contain; }
+    .brand-name { font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
+    .brand-name span, .title span { color: var(--blue); }
+
+    .code {
+      display: inline-block; padding: 5px 14px; border-radius: 20px; margin-bottom: 1.4rem;
+      background: var(--blue-dim); border: 1px solid rgba(74,144,217,0.2);
+      font-size: 12px; font-weight: 600; color: var(--blue); letter-spacing: 0.04em;
+    }
+    .title {
+      font-size: clamp(28px, 5vw, 44px); font-weight: 800;
+      line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1rem;
+    }
+    .desc { font-size: 15px; color: var(--muted); max-width: 440px; margin: 0 auto 2.2rem; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 11px 24px; border-radius: 8px;
+      background: var(--blue); color: #FFF; border: 1px solid var(--blue);
+      font-size: 13px; font-weight: 600;
+      transition: all 0.2s var(--ease);
+    }
+    .btn:hover { background: var(--blue-hover); transform: translateY(-1.5px); }
+    .btn:focus-visible { outline: 3px solid var(--blue-dim); outline-offset: 2px; }
+
+    footer { margin-top: 3.5rem; font-size: 11px; color: var(--hint); font-weight: 500; }
+  </style>
+</head>
+<body>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <a class="brand" href="/" aria-label="JCMD home">
+    <img src="/assets/logo.png" alt="JCMD Logo">
+    <span class="brand-name">JC<span>MD</span></span>
+  </a>
+
+  <main>
+    <span class="code">404</span>
+    <h1 class="title">Page <span>not found.</span></h1>
+    <p class="desc">The page you're looking for doesn't exist or may have moved. Head back home to see everything JCMD has built.</p>
+    <a class="btn" href="/">← Back to home</a>
+  </main>
+
+  <footer>© 2026 JCMD · Calamba City, Laguna</footer>
+</body>
+</html>
