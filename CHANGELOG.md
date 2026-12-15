@@ -8,6 +8,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- `privacy.html` (served at `/privacy`): a plain-language privacy policy in the main site's style, with the same nav look, footer, logo and palette. It covers the inquiry form and its fields, Formspree as the form processor, the fact that there are no analytics and no cookies, local storage (the future consent choice, and demo data that never leaves the device), the outside services the site relies on (GitHub Pages, Google Fonts, jsDelivr), no selling of data, and how to ask for an inquiry to be deleted. It ends with a "not legal advice" note. A "Privacy" link was added to the footers of `index.html`, `privacy.html` and `404.html`, and the page was added to `sitemap.xml`.
+- `js/analytics.js`: consent and analytics plumbing that is complete but switched off (`ANALYTICS_ENABLED = false`). It loads nothing external and sends nothing.
+  - A consent API (`getConsent`, `setConsent`, `resetConsent`), stored in `localStorage` with try/catch.
+  - `trackEvent` and `trackPageview` stubs that only run when analytics is enabled and the visitor has accepted. A browser Global Privacy Control signal counts as declined.
+  - An on-brand consent banner with Accept and Decline, a privacy link and 44px tap targets. It slides in only when reduced motion isn't requested, and on phones it is full-width with a "decide later" close button. It is created only when analytics is enabled and no choice has been stored, so it never appears today.
+  - Hidden consent controls on the privacy page that appear once analytics is enabled.
+  - `index.html` calls `trackEvent` for project link clicks and successful inquiries (project type only, never personal details). Both calls are no-ops for now.
+  - To switch on analytics: add a backend call in `send()`, flip the flag, and update the privacy page.
+- Animation polish on `index.html`. Every new effect runs only when reduced motion isn't requested:
+  - Scroll reveals now cascade in reading order among the elements entering together, so a row of cards fills in left to right. Each card's delay is cleared after it appears, so hover effects respond immediately.
+  - A project card's preview icon lifts slightly when the card is hovered, and step illustrations lift with their card.
+  - The arrows on "Get in Touch", "Launch Demo" and "Send Inquiry" nudge right on hover, and external-link icons nudge up and right.
+  - The privacy page fades its content up on load, and its back arrows nudge left on hover.
 - `assets/logo-256.png`: a retina (2×) logo made from the original 1254px source, trimmed and padded exactly like `logo-128.png`. The nav and footer logos in `index.html` and the logo on `404.html` now offer both sizes through `srcset` and `sizes`, so the browser picks the smallest file that is sharp enough at each screen density. Display sizes are unchanged.
 - `LICENSE`: the MIT License, "Copyright (c) 2026 JCMD (long4sure)". The code was already public, but with no license it was legally all rights reserved. With MIT, the site's "open source" and "free to use and build on" wording is accurate.
 - "About JCMD" section in `index.html`, between the hero and Live Projects. It has a short intro to JCMD and a four-step "How JCMD helps" row: Pick a tool, Free and offline, Made for local business, and Open source. "About" links were added to the desktop nav, mobile nav and footer.
@@ -22,6 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `assets/illustrations/hero-dashboard.svg`: an original hero illustration in the brand palette (blue `#4A90D9`, navy and gold from the logo). It shows a sales dashboard, a POS receipt, a storefront and a "works offline" badge.
 
 ### Changed
+- Reduced-motion handling in `index.html`: looping animations (hero float, background blobs, badge pulse) now play once and stop instead of looping at near-zero duration, which could flicker. Animation and transition delays are also removed, so content appears immediately.
 - Mobile responsiveness pass on `index.html`, checked at 360, 390 and 768px. No horizontal overflow at any of them. Layout itself is unchanged:
   - Touch targets are at least 44px tall on phones (≤640px) and on any touch screen, tablets included. This covers the nav links, the mobile menu items, the hamburger button (now 44×44), all buttons (hero, project cards, ERP demos, Facebook), contact form inputs and select (submit 48px), the contact phone and email links, and the footer links.
   - Small labels (card tags, card specs, form labels) go from 10px to 11px at 860px and below.
