@@ -295,7 +295,7 @@
       font-size: 11px; font-weight: 700; color: var(--blue); letter-spacing: 0.08em;
     }
     .step-title { font-size: 15px; font-weight: 700; color: var(--text); line-height: 1.3; }
-    .step-desc  { font-size: 13px; color: var(--muted); line-height: 1.6; }
+    .step-desc  { font-size: 13px; color: var(--muted); line-height: 1.6; text-wrap: pretty; }
     .step-desc a { color: var(--blue); font-weight: 600; }
     .step-desc a:hover { text-decoration: underline; }
     .divider {
@@ -376,7 +376,7 @@
       background: var(--bg); color: var(--muted);
     }
     .card-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
-    .card-actions .btn { flex: 1; justify-content: center; }
+    .card-actions .btn { flex: 1; justify-content: center; white-space: nowrap; }
 
     /* ── CONTACT FORM ── */
     .contact-grid {
@@ -517,7 +517,27 @@
       .step-art { width: 96px; max-width: none; flex-shrink: 0; margin: 0; }
       .step-body { display: flex; flex-direction: column; gap: 4px; }
       footer { flex-direction: column; text-align: center; }
-      .footer-links { justify-content: center; }
+      .footer-links { justify-content: center; max-width: 300px; margin: 0 auto; }
+      .nav-ham { width: 44px; height: 44px; align-items: center; justify-content: center; padding: 0; margin-right: -10px; }
+      .nav-mobile { gap: 0.25rem; }
+    }
+    /* Touch targets: at least 44px tall on phones and on any touch screen (tablets included) */
+    @media (max-width: 640px), (pointer: coarse) {
+      .nav-link, .nav-mobile button { min-height: 44px; }
+      .btn { min-height: 44px; }
+      .form-input, .form-select { min-height: 44px; }
+      .form-submit { min-height: 48px; }
+      .contact-item a { display: inline-block; padding: 12px 0; margin: -12px 0; }
+      .footer-links { gap: 0 0.25rem; }
+      .footer-links button { min-height: 44px; padding: 0 8px; }
+    }
+    /* Small labels: nudge up from 10px so they stay readable on phones and tablets */
+    @media (max-width: 860px) {
+      .card-tag, .card-spec, .form-label { font-size: 11px; }
+    }
+    @media (max-width: 420px) {
+      .step-card { gap: 12px; padding: 14px; }
+      .step-art { width: 76px; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.1ms !important; }

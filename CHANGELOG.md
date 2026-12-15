@@ -22,6 +22,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `assets/illustrations/hero-dashboard.svg`: an original hero illustration in the brand palette (blue `#4A90D9`, navy and gold from the logo). It shows a sales dashboard, a POS receipt, a storefront and a "works offline" badge.
 
 ### Changed
+- Mobile responsiveness pass on `index.html`, checked at 360, 390 and 768px. No horizontal overflow at any of them. Layout itself is unchanged:
+  - Touch targets are at least 44px tall on phones (≤640px) and on any touch screen, tablets included. This covers the nav links, the mobile menu items, the hamburger button (now 44×44), all buttons (hero, project cards, ERP demos, Facebook), contact form inputs and select (submit 48px), the contact phone and email links, and the footer links.
+  - Small labels (card tags, card specs, form labels) go from 10px to 11px at 860px and below.
+  - Project card buttons no longer wrap, so the Library Management System's "Download ZIP" stays on one line.
+  - Footer links wrap as a centred 3 + 2 block instead of leaving "Contact" alone on its own line.
+  - About "How JCMD helps" step cards: tighter padding and a smaller illustration at 420px and below, which gives the text more width. Step descriptions use `text-wrap: pretty` to avoid one-word last lines.
+- `templates/music-artist/style.css`: added the standard `appearance: none` next to `-webkit-appearance: none` on the form inputs.
 - Contact form inputs in `index.html`: added the standard `appearance: none` next to `-webkit-appearance: none`. This clears the CSS lint warning and is spec-compliant.
 - About intro wording, which no longer leaves a single word on the last line at desktop widths. It now ends "Everything here is made by JCMD, shared openly, and built while learning along the way." The final three words are kept together, and the paragraph uses `text-wrap: pretty`.
 - `og:image` and `twitter:image` now point to the 1200×630 `assets/og-image.png` (with matching width, height, type and alt text) in place of the square logo. The placeholder TODO in the page head has been removed.
