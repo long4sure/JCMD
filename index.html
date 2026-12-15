@@ -159,10 +159,29 @@
     /* ── HERO ── */
     .hero {
       min-height: 76vh;
-      display: flex; flex-direction: column; justify-content: center; align-items: center;
-      text-align: center;
-      padding: calc(var(--nav-h) + 4rem) 2rem 4rem;
+      display: flex; align-items: center;
+      padding: calc(var(--nav-h) + 3.5rem) var(--px) 4rem;
       position: relative; overflow: hidden;
+    }
+    .hero-inner {
+      position: relative; z-index: 1;
+      width: 100%; max-width: 1200px; margin: 0 auto;
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 3rem; align-items: center;
+    }
+    .hero-copy { display: flex; flex-direction: column; align-items: flex-start; text-align: left; }
+
+    .hero-art {
+      display: flex; justify-content: center;
+      opacity: 0; animation: fadeUp 0.9s 0.4s var(--ease) forwards;
+    }
+    .hero-art img {
+      width: 100%; max-width: 560px; height: auto;
+      animation: heroFloat 7s ease-in-out 1.4s infinite;
+    }
+    @keyframes heroFloat {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-8px); }
     }
     .hero-blob {
       position: absolute; border-radius: 50%; filter: blur(120px);
@@ -182,8 +201,6 @@
       from { transform: translate(0,0) scale(1); }
       to   { transform: translate(30px,-40px) scale(1.06); }
     }
-
-    .hero-logo-wrap { display: none; }
 
     .hero-badge {
       display: inline-flex; align-items: center; gap: 0.6rem;
@@ -215,7 +232,7 @@
     }
 
     .hero-btns {
-      display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+      display: flex; gap: 12px; justify-content: flex-start; flex-wrap: wrap;
       opacity: 0; animation: fadeUp 0.8s 0.55s var(--ease) forwards;
     }
 
@@ -414,6 +431,11 @@
     /* ── RESPONSIVE ── */
     @media (max-width: 1024px) { :root { --px: 2rem; } }
     @media (max-width: 860px) {
+      .hero { min-height: auto; }
+      .hero-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .hero-copy { align-items: center; text-align: center; }
+      .hero-btns { justify-content: center; }
+      .hero-art img { max-width: 440px; }
       .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
       .contact-info-panel { position: static; }
     }
@@ -423,7 +445,8 @@
       .nav-links { display: none; }
       .nav-ham { display: flex; }
       .nav-mobile { display: flex; }
-      .hero { padding: calc(var(--nav-h) + 2.5rem) 1.2rem 3rem; }
+      .hero { padding: calc(var(--nav-h) + 2.5rem) var(--px) 3rem; }
+      .hero-inner { gap: 2rem; }
       .hero-title { font-size: clamp(24px, 8vw, 32px); }
       .hero-btns { flex-direction: column; align-items: stretch; width: 100%; }
       .hero-btns .btn { justify-content: center; }
@@ -475,25 +498,30 @@
     <div class="hero-blob hero-blob-1"></div>
     <div class="hero-blob hero-blob-2"></div>
 
-    <div class="hero-logo-wrap">
-      <img src="assets/logo-128.png" width="128" height="128" alt="JCMD">
-    </div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="hero-badge">
+          <div class="badge-dot"></div>
+          Open-source · Calamba City, Laguna
+        </div>
 
-    <div class="hero-badge">
-      <div class="badge-dot"></div>
-      Open-source · Calamba City, Laguna
-    </div>
+        <h1 class="hero-title">
+          Everything I've built,<br>
+          <span>live on the internet.</span>
+        </h1>
+        <p class="hero-desc">
+          A collection of free, open-source projects — from offline ERP systems and browser-based POS registers to clean website templates and custom desktop apps.
+        </p>
+        <div class="hero-btns">
+          <button onclick="scrollToSection('live')" class="btn btn-blue"><i class="ti ti-world"></i> View Live Projects</button>
+          <button onclick="scrollToSection('contact')" class="btn btn-ghost">Get in Touch →</button>
+        </div>
+      </div>
 
-    <h1 class="hero-title">
-      Everything I've built,<br>
-      <span>live on the internet.</span>
-    </h1>
-    <p class="hero-desc">
-      A collection of free, open-source projects — from offline ERP systems and browser-based POS registers to clean website templates and custom desktop apps.
-    </p>
-    <div class="hero-btns">
-      <button onclick="scrollToSection('live')" class="btn btn-blue"><i class="ti ti-world"></i> View Live Projects</button>
-      <button onclick="scrollToSection('contact')" class="btn btn-ghost">Get in Touch →</button>
+      <div class="hero-art">
+        <img src="assets/illustrations/hero-dashboard.svg" width="600" height="480"
+             alt="Illustration of a sales dashboard, a point-of-sale receipt, a small storefront and a works-offline badge">
+      </div>
     </div>
   </section>
 
