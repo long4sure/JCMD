@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Pick a tool</title>
+  <desc id="d">A point-of-sale register card in front of a website template card, with a check mark showing one has been chosen.</desc>
+  <defs>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#2F6FB5" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="tpl"><rect x="58" y="20" width="78" height="58" rx="9"/></clipPath>
+  </defs>
+
+  <path d="M20 66C17 36 46 14 82 15C118 16 145 37 142 68C139 99 110 110 78 109C44 108 23 95 20 66Z" fill="#DCE9F7" opacity="0.75"/>
+
+  <!-- template card (back) -->
+  <g filter="url(#sh)"><rect x="58" y="20" width="78" height="58" rx="9" fill="#FFFFFF"/></g>
+  <g clip-path="url(#tpl)"><rect x="58" y="20" width="78" height="13" fill="#F3F7FC"/></g>
+  <rect x="58.5" y="20.5" width="77" height="57" rx="8.5" stroke="#E1E8F0"/>
+  <circle cx="66" cy="26.5" r="2" fill="#F3A39C"/>
+  <circle cx="72" cy="26.5" r="2" fill="#F5D38A"/>
+  <circle cx="78" cy="26.5" r="2" fill="#A6DBB0"/>
+  <rect x="98" y="39" width="30" height="20" rx="4" fill="#DCE9F7"/>
+  <circle cx="121" cy="44" r="2.6" fill="#F2B84B"/>
+  <path d="M100 57l8-8 6 6 3-3 7 5z" fill="#A9CBEF"/>
+  <rect x="98" y="64" width="30" height="5" rx="2.5" fill="#CFDCEB"/>
+
+  <!-- register card (front) -->
+  <g filter="url(#sh)"><rect x="22" y="42" width="72" height="56" rx="10" fill="#FFFFFF"/></g>
+  <rect x="22.5" y="42.5" width="71" height="55" rx="9.5" stroke="#E1E8F0"/>
+  <rect x="31" y="51" width="32" height="15" rx="4" fill="#23395B"/>
+  <rect x="35" y="56" width="16" height="4" rx="2" fill="#7FB1E6"/>
+  <rect x="31" y="72" width="9" height="7" rx="2" fill="#DCE9F7"/>
+  <rect x="43" y="72" width="9" height="7" rx="2" fill="#DCE9F7"/>
+  <rect x="55" y="72" width="9" height="7" rx="2" fill="#DCE9F7"/>
+  <rect x="31" y="82" width="9" height="7" rx="2" fill="#DCE9F7"/>
+  <rect x="43" y="82" width="9" height="7" rx="2" fill="#DCE9F7"/>
+  <rect x="55" y="82" width="9" height="7" rx="2" fill="#DCE9F7"/>
+  <rect x="68" y="51" width="17" height="38" rx="4" fill="#4A90D9"/>
+
+  <!-- chosen -->
+  <circle cx="92" cy="94" r="12" fill="#4A90D9" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M86.5 94.5l3.6 3.6 7-7.4" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M26 18Q26 26 34 26Q26 26 26 34Q26 26 18 26Q26 26 26 18Z" fill="#F2B84B"/>
+  <circle cx="146" cy="88" r="3" fill="#4A90D9" opacity="0.45"/>
+</svg>
