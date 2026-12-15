@@ -55,3 +55,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 - `css/portfolio.css` and `js/portfolio.js`: leftovers from an earlier version of the home page. No page loaded them; `index.html` keeps its styles and scripts inline.
 - The hidden `.hero-logo-wrap` markup and its CSS, replaced by the hero illustration.
+
+### Fixed
+- The logo now has a transparent background instead of a white square, so the favicon and browser tab show a clean circle on light and dark themes. All logo files were regenerated from the original 1254px artwork with the same file names and sizes, so no page references changed:
+  - `assets/logo.png` (512), `logo-256.png` and `logo-128.png` keep the full emblem, ring plus stars and dots, with everything outside it transparent and soft edges with no white fringe.
+  - `favicon.ico` (16/32/48), `favicon-32.png` and `favicon-16.png` are a clean circle cut at the ring's outer edge. The small stars and dots, which were unreadable at tab size, are left out.
+  - `assets/apple-touch-icon.png` stays opaque on purpose, because iOS turns transparency black. It now sits on a soft light-blue tile matching the site background instead of plain white.
+  - Files are saved as 256-colour PNGs with alpha, which keeps them at or below their previous sizes.
