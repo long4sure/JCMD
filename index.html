@@ -254,6 +254,16 @@
       font-size: 14px; color: var(--muted); line-height: 1.6;
       max-width: 560px; margin-bottom: 3rem;
     }
+    /* Section header with a spot illustration beside the text */
+    .section-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 2rem; margin-bottom: 3rem;
+    }
+    .section-head-text { min-width: 0; }
+    .section-head .section-sub { margin-bottom: 0; }
+    .section-art {
+      flex-shrink: 0; width: 140px; height: auto;
+    }
     .divider {
       height: 1px;
       background: linear-gradient(90deg, transparent, var(--border) 20%, var(--border) 80%, transparent);
@@ -341,6 +351,10 @@
     .contact-info-panel {
       background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
       padding: 32px; position: sticky; top: calc(var(--nav-h) + 2rem);
+    }
+    .contact-art {
+      display: block; width: 100%; max-width: 200px; height: auto;
+      margin: -6px 0 18px -8px;
     }
     .contact-info-title { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
     .contact-info-title span { color: var(--blue); }
@@ -457,6 +471,9 @@
       .form-input, .form-textarea, .form-select { font-size: 16px; }
       .contact-info-panel, .contact-form-panel { padding: 20px; }
       .contact-socials .btn { width: 100%; justify-content: center; }
+      .section-head { flex-direction: column; align-items: flex-start; gap: 1rem; margin-bottom: 2rem; }
+      .section-art { order: -1; width: 104px; }
+      .contact-art { max-width: 160px; }
       footer { flex-direction: column; text-align: center; }
       .footer-links { justify-content: center; }
     }
@@ -663,9 +680,14 @@
 
   <!-- ══ ERP SYSTEMS ══ -->
   <section class="section" id="erp">
-    <p class="section-label reveal">Free ERP & POS Demos</p>
-    <h2 class="section-title reveal">Offline Business Systems</h2>
-    <p class="section-sub reveal">Fully functional POS registers and ERP dashboards that run right in your browser using local storage — no server required.</p>
+    <div class="section-head">
+      <div class="section-head-text">
+        <p class="section-label reveal">Free ERP & POS Demos</p>
+        <h2 class="section-title reveal">Offline Business Systems</h2>
+        <p class="section-sub reveal">Fully functional POS registers and ERP dashboards that run right in your browser using local storage — no server required.</p>
+      </div>
+      <img class="section-art reveal-s" src="assets/illustrations/erp-pos.svg" width="240" height="180" alt="" loading="lazy">
+    </div>
 
     <div class="card-grid">
 
@@ -760,9 +782,14 @@
 
   <!-- ══ TEMPLATES ══ -->
   <section class="section" id="templates">
-    <p class="section-label reveal">Website Templates</p>
-    <h2 class="section-title reveal">Business Site Demos</h2>
-    <p class="section-sub reveal">Handcrafted static templates for local businesses — deployable free on GitHub Pages or Netlify.</p>
+    <div class="section-head">
+      <div class="section-head-text">
+        <p class="section-label reveal">Website Templates</p>
+        <h2 class="section-title reveal">Business Site Demos</h2>
+        <p class="section-sub reveal">Handcrafted static templates for local businesses — deployable free on GitHub Pages or Netlify.</p>
+      </div>
+      <img class="section-art reveal-s" src="assets/illustrations/templates-web.svg" width="240" height="180" alt="" loading="lazy">
+    </div>
 
     <div class="card-grid">
 
@@ -854,6 +881,7 @@
 
     <div class="contact-grid">
       <div class="contact-info-panel reveal-l">
+        <img class="contact-art" src="assets/illustrations/contact-chat.svg" width="240" height="180" alt="" loading="lazy">
         <div class="contact-info-title">Open for <span>collaboration.</span></div>
         <p class="contact-info-sub">Want to collaborate, need a free website, or have a project idea? Reach out — JCMD is always up for building something new.</p>
 

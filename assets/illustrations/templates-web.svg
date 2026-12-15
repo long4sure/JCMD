@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Website templates</title>
+  <desc id="d">A browser window showing a website layout with a hero block, an image and cards, a matching phone layout, and a cursor.</desc>
+  <defs>
+    <filter id="sh" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#2F6FB5" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="win"><rect x="30" y="34" width="156" height="114" rx="12"/></clipPath>
+    <clipPath id="ph"><rect x="168" y="78" width="46" height="80" rx="9"/></clipPath>
+  </defs>
+
+  <!-- backdrop -->
+  <path d="M28 98C24 56 68 24 122 26C178 28 218 58 214 104C210 150 166 166 116 164C64 162 32 142 28 98Z" fill="#DCE9F7" opacity="0.75"/>
+
+  <!-- browser -->
+  <g filter="url(#sh)">
+    <rect x="30" y="34" width="156" height="114" rx="12" fill="#FFFFFF"/>
+  </g>
+  <g clip-path="url(#win)">
+    <rect x="30" y="34" width="156" height="22" fill="#F3F7FC"/>
+    <line x1="30" y1="56.5" x2="186" y2="56.5" stroke="#E6EDF5"/>
+  </g>
+  <rect x="30.5" y="34.5" width="155" height="113" rx="11.5" stroke="#E1E8F0"/>
+  <circle cx="43" cy="45" r="3" fill="#F3A39C"/>
+  <circle cx="52" cy="45" r="3" fill="#F5D38A"/>
+  <circle cx="61" cy="45" r="3" fill="#A6DBB0"/>
+  <rect x="76" y="40" width="80" height="10" rx="5" fill="#FFFFFF" stroke="#E1E8F0"/>
+
+  <!-- hero block -->
+  <rect x="42" y="66" width="76" height="38" rx="6" fill="#4A90D9"/>
+  <rect x="50" y="75" width="44" height="6" rx="3" fill="#FFFFFF"/>
+  <rect x="50" y="85" width="30" height="4" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="50" y="93" width="20" height="6" rx="3" fill="#23395B"/>
+  <!-- image block -->
+  <rect x="124" y="66" width="50" height="38" rx="6" fill="#DCE9F7"/>
+  <circle cx="160" cy="76" r="4.5" fill="#F2B84B"/>
+  <path d="M128 100l14-15 10 10 6-6 12 11z" fill="#A9CBEF"/>
+  <!-- cards -->
+  <rect x="42.5" y="112.5" width="39" height="26" rx="5" fill="#FFFFFF" stroke="#E6EDF5"/>
+  <rect x="48" y="119" width="14" height="5" rx="2.5" fill="#A9CBEF"/>
+  <rect x="48" y="129" width="24" height="4" rx="2" fill="#CFDCEB"/>
+  <rect x="88.5" y="112.5" width="39" height="26" rx="5" fill="#FFFFFF" stroke="#E6EDF5"/>
+  <rect x="94" y="119" width="14" height="5" rx="2.5" fill="#A9CBEF"/>
+  <rect x="94" y="129" width="24" height="4" rx="2" fill="#CFDCEB"/>
+  <rect x="134.5" y="112.5" width="39" height="26" rx="5" fill="#FFFFFF" stroke="#E6EDF5"/>
+  <rect x="140" y="119" width="14" height="5" rx="2.5" fill="#A9CBEF"/>
+  <rect x="140" y="129" width="24" height="4" rx="2" fill="#CFDCEB"/>
+
+  <!-- phone -->
+  <g filter="url(#sh)">
+    <rect x="168" y="78" width="46" height="80" rx="9" fill="#FFFFFF"/>
+  </g>
+  <g clip-path="url(#ph)">
+    <rect x="168" y="78" width="46" height="30" fill="#4A90D9"/>
+  </g>
+  <rect x="168.5" y="78.5" width="45" height="79" rx="8.5" stroke="#E1E8F0"/>
+  <rect x="175" y="88" width="24" height="5" rx="2.5" fill="#FFFFFF"/>
+  <rect x="175" y="97" width="16" height="4" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="175" y="115" width="32" height="14" rx="4" fill="#DCE9F7"/>
+  <rect x="175" y="134" width="32" height="14" rx="4" fill="#F3F7FC" stroke="#E6EDF5"/>
+
+  <!-- cursor -->
+  <path d="M110 96l0 22 6-5.5 4 9 4.2-1.8-4-8.8 8-.4z" fill="#23395B" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- accents -->
+  <path d="M206 34Q206 44 216 44Q206 44 206 54Q206 44 196 44Q206 44 206 34Z" fill="#F2B84B"/>
+  <path d="M22 148Q22 154 28 154Q22 154 22 160Q22 154 16 154Q22 154 22 148Z" fill="#F2B84B"/>
+  <circle cx="20" cy="64" r="5" stroke="#A9CBEF" stroke-width="2"/>
+  <circle cx="226" cy="120" r="3.5" fill="#4A90D9" opacity="0.45"/>
+</svg>

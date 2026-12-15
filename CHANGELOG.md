@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Original spot illustrations for the ERP and Templates section headers and the contact panel, in the brand palette matching the hero.
 - `404.html`: a branded "Page not found" page that matches the main site. GitHub Pages serves it automatically for unknown URLs.
 - `CHANGELOG.md`: this file.
 - Optimized icon set made from the logo: `assets/logo-128.png` (nav, footer and 404 page), `assets/apple-touch-icon.png` (180×180), `assets/favicon-32.png`, `assets/favicon-16.png`, and a root `favicon.ico` (16/32/48). The small sizes are trimmed to the emblem so it stays readable.
