@@ -330,7 +330,13 @@ tr:hover td { background: #fafaf9; }
 .login-footer a { color: var(--accent2); font-weight: 500; }
 
 /* ---- Responsive ---- */
+/* Mobile header: hidden by default (desktop), shown inside the 768px query below */
+.mobile-header { display: none; }
+
 @media (max-width: 768px) {
+  /* Stack the sticky mobile header above the content (the sidebar is fixed off-canvas here) */
+  .app-shell { flex-direction: column; }
+
   .sidebar {
     position: fixed;
     left: -220px;
@@ -383,6 +389,3 @@ tr:hover td { background: #fafaf9; }
   .form-grid { grid-template-columns: 1fr; }
   .grid-2 { grid-template-columns: 1fr; }
 }
-
-/* Mobile header hidden on desktop */
-.mobile-header { display: none; }

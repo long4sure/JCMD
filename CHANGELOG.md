@@ -55,3 +55,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 - `css/portfolio.css` and `js/portfolio.js`: leftovers from an earlier version of the home page. No page loaded them; `index.html` keeps its styles and scripts inline.
 - The hidden `.hero-logo-wrap` markup and its CSS, replaced by the hero illustration.
+
+### Fixed
+- ERP demo dashboards (BrewBooks, KarindERP and StoreERP): on phones the mobile header was hidden at every width, so the menu button was missing and the sidebar couldn't be opened. In `css/style.css`, a `.mobile-header { display: none; }` rule placed after the 768px media query overrode it. That rule is now the desktop default before the query, and the query shows the header at 768px and below. The shell also stacks the header above the content at that width, so it no longer squeezes the dashboard into a narrow column. Desktop is unchanged.
