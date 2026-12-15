@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Point of sale and inventory</title>
+  <desc id="d">A cash register with a display and a printed receipt, next to stacked inventory boxes.</desc>
+  <defs>
+    <filter id="sh" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#2F6FB5" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="body"><rect x="36" y="94" width="124" height="60" rx="10"/></clipPath>
+  </defs>
+
+  <!-- backdrop -->
+  <path d="M30 104C26 60 70 28 122 30C176 32 216 62 212 108C208 152 166 168 118 166C66 164 34 146 30 104Z" fill="#DCE9F7" opacity="0.75"/>
+
+  <!-- receipt (behind register) -->
+  <g filter="url(#sh)">
+    <path d="M118 104V50l4.5 3 4.5-3 4.5 3 4.5-3 4.5 3 4.5-3 4.5 3V104Z" fill="#FFFFFF"/>
+  </g>
+  <rect x="124" y="62" width="20" height="4" rx="2" fill="#CFDCEB"/>
+  <rect x="124" y="71" width="14" height="4" rx="2" fill="#CFDCEB"/>
+  <rect x="124" y="80" width="20" height="5" rx="2.5" fill="#23395B"/>
+
+  <!-- display -->
+  <rect x="70" y="80" width="14" height="16" rx="2" fill="#CFDCEB"/>
+  <g filter="url(#sh)">
+    <rect x="50" y="48" width="56" height="34" rx="8" fill="#23395B"/>
+  </g>
+  <rect x="58" y="57" width="26" height="6" rx="3" fill="#7FB1E6"/>
+  <rect x="58" y="68" width="38" height="5" rx="2.5" fill="#FFFFFF" opacity="0.55"/>
+
+  <!-- register body -->
+  <g filter="url(#sh)">
+    <rect x="36" y="94" width="124" height="60" rx="10" fill="#FFFFFF"/>
+  </g>
+  <g clip-path="url(#body)">
+    <rect x="36" y="136" width="124" height="18" fill="#4A90D9"/>
+  </g>
+  <rect x="36.5" y="94.5" width="123" height="59" rx="9.5" stroke="#E1E8F0"/>
+  <rect x="84" y="143" width="28" height="4" rx="2" fill="#FFFFFF"/>
+  <!-- keypad -->
+  <rect x="48" y="104" width="16" height="10" rx="3" fill="#DCE9F7"/>
+  <rect x="68" y="104" width="16" height="10" rx="3" fill="#DCE9F7"/>
+  <rect x="88" y="104" width="16" height="10" rx="3" fill="#DCE9F7"/>
+  <rect x="48" y="118" width="16" height="10" rx="3" fill="#DCE9F7"/>
+  <rect x="68" y="118" width="16" height="10" rx="3" fill="#DCE9F7"/>
+  <rect x="88" y="118" width="16" height="10" rx="3" fill="#DCE9F7"/>
+  <rect x="112" y="104" width="36" height="24" rx="5" fill="#4A90D9"/>
+  <path d="M123 116.5l4 4 9-9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- inventory boxes -->
+  <g filter="url(#sh)">
+    <rect x="168" y="114" width="44" height="40" rx="5" fill="#A9CBEF"/>
+  </g>
+  <rect x="186" y="114" width="8" height="40" fill="#7FB1E6"/>
+  <rect x="174" y="140" width="10" height="7" rx="2" fill="#FFFFFF"/>
+  <g filter="url(#sh)">
+    <rect x="176" y="84" width="30" height="30" rx="5" fill="#C9DEF4"/>
+  </g>
+  <rect x="187" y="84" width="8" height="30" fill="#A9CBEF"/>
+
+  <!-- accents -->
+  <path d="M40 36Q40 46 50 46Q40 46 40 56Q40 46 30 46Q40 46 40 36Z" fill="#F2B84B"/>
+  <path d="M214 62Q214 68 220 68Q214 68 214 74Q214 68 208 68Q214 68 214 62Z" fill="#F2B84B"/>
+  <circle cx="160" cy="28" r="5" stroke="#A9CBEF" stroke-width="2"/>
+  <circle cx="22" cy="132" r="3.5" fill="#4A90D9" opacity="0.45"/>
+</svg>
