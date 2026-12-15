@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Made for local business</title>
+  <desc id="d">A small neighbourhood shop with a striped awning and a location pin beside it.</desc>
+  <defs>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#2F6FB5" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="shop"><rect x="30" y="30" width="80" height="76" rx="12"/></clipPath>
+  </defs>
+
+  <path d="M20 66C17 36 46 14 82 15C118 16 145 37 142 68C139 99 110 110 78 109C44 108 23 95 20 66Z" fill="#DCE9F7" opacity="0.75"/>
+
+  <!-- shop -->
+  <g filter="url(#sh)"><rect x="30" y="30" width="80" height="76" rx="12" fill="#FFFFFF"/></g>
+  <g clip-path="url(#shop)"><rect x="42" y="62" width="56" height="44" fill="#EEF4FB"/></g>
+  <rect x="38" y="40" width="64" height="14" rx="3" fill="#4A90D9"/>
+  <rect x="48.7" y="40" width="10.7" height="14" fill="#FFFFFF"/>
+  <rect x="70" y="40" width="10.7" height="14" fill="#FFFFFF"/>
+  <rect x="91.3" y="40" width="10.7" height="14" fill="#FFFFFF"/>
+  <path d="M38 54a5.33 5.33 0 0 0 10.7 0" fill="#4A90D9"/>
+  <path d="M48.7 54a5.33 5.33 0 0 0 10.7 0" fill="#DCE9F7"/>
+  <path d="M59.3 54a5.33 5.33 0 0 0 10.7 0" fill="#4A90D9"/>
+  <path d="M70 54a5.33 5.33 0 0 0 10.7 0" fill="#DCE9F7"/>
+  <path d="M80.7 54a5.33 5.33 0 0 0 10.7 0" fill="#4A90D9"/>
+  <path d="M91.3 54a5.33 5.33 0 0 0 10.7 0" fill="#DCE9F7"/>
+  <rect x="38.5" y="40.5" width="63" height="13" rx="2.5" stroke="#2F6FB5" stroke-opacity="0.25"/>
+  <rect x="47" y="68" width="14" height="12" rx="3" fill="#A9CBEF"/>
+  <rect x="79" y="68" width="14" height="12" rx="3" fill="#A9CBEF"/>
+  <rect x="63" y="76" width="14" height="30" rx="3" fill="#4A90D9"/>
+  <circle cx="73.5" cy="91" r="1.4" fill="#FFFFFF"/>
+
+  <!-- location pin -->
+  <ellipse cx="124" cy="80" rx="8" ry="2.6" fill="#A9CBEF"/>
+  <g filter="url(#sh)">
+    <path d="M124 78C124 78 108 62 108 51A16 16 0 0 1 140 51C140 62 124 78 124 78Z" fill="#23395B"/>
+  </g>
+  <circle cx="124" cy="51" r="6" fill="#F2B84B"/>
+
+  <path d="M28 14Q28 21 35 21Q28 21 28 28Q28 21 21 21Q28 21 28 14Z" fill="#F2B84B"/>
+  <circle cx="146" cy="100" r="3" fill="#4A90D9" opacity="0.45"/>
+</svg>
