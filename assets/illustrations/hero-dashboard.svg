@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">JCMD business tools</title>
+  <desc id="d">A browser dashboard with sales charts, a point-of-sale receipt, a small storefront, and a "works offline" badge.</desc>
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2F6FB5" flood-opacity="0.13"/>
+    </filter>
+    <filter id="sh-sm" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#2F6FB5" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="win"><rect x="150" y="90" width="380" height="270" rx="16"/></clipPath>
+    <clipPath id="pos"><rect x="78" y="196" width="150" height="214" rx="16"/></clipPath>
+    <clipPath id="shop"><rect x="470" y="40" width="104" height="98" rx="14"/></clipPath>
+  </defs>
+
+  <!-- backdrop -->
+  <path d="M90 262C80 150 192 62 322 70C452 78 562 152 546 272C530 392 420 442 300 432C170 422 100 362 90 262Z" fill="#DCE9F7" opacity="0.75"/>
+
+  <!-- browser window -->
+  <g filter="url(#sh)">
+    <rect x="150" y="90" width="380" height="270" rx="16" fill="#FFFFFF"/>
+  </g>
+  <g clip-path="url(#win)">
+    <rect x="150" y="90" width="380" height="34" fill="#F3F7FC"/>
+    <rect x="150" y="124" width="70" height="236" fill="#F8FBFE"/>
+    <line x1="150" y1="124.5" x2="530" y2="124.5" stroke="#E6EDF5"/>
+    <line x1="220.5" y1="124" x2="220.5" y2="360" stroke="#E6EDF5"/>
+  </g>
+  <rect x="150.5" y="90.5" width="379" height="269" rx="15.5" stroke="#E1E8F0"/>
+  <circle cx="172" cy="107" r="4.5" fill="#F3A39C"/>
+  <circle cx="186" cy="107" r="4.5" fill="#F5D38A"/>
+  <circle cx="200" cy="107" r="4.5" fill="#A6DBB0"/>
+  <rect x="250" y="99" width="180" height="16" rx="8" fill="#FFFFFF" stroke="#E1E8F0"/>
+  <circle cx="262" cy="107" r="3" fill="#A9CBEF"/>
+  <rect x="272" y="104.5" width="64" height="5" rx="2.5" fill="#CFDCEB"/>
+
+  <!-- sidebar -->
+  <rect x="162" y="140" width="46" height="16" rx="6" fill="#4A90D9"/>
+  <rect x="169" y="146" width="24" height="4" rx="2" fill="#FFFFFF"/>
+  <rect x="164" y="170" width="10" height="10" rx="3" fill="#DCE9F7"/>
+  <rect x="179" y="173" width="27" height="4" rx="2" fill="#DCE9F7"/>
+  <rect x="164" y="192" width="10" height="10" rx="3" fill="#DCE9F7"/>
+  <rect x="179" y="195" width="22" height="4" rx="2" fill="#DCE9F7"/>
+  <rect x="164" y="214" width="10" height="10" rx="3" fill="#DCE9F7"/>
+  <rect x="179" y="217" width="25" height="4" rx="2" fill="#DCE9F7"/>
+  <rect x="164" y="236" width="10" height="10" rx="3" fill="#DCE9F7"/>
+  <rect x="179" y="239" width="18" height="4" rx="2" fill="#DCE9F7"/>
+
+  <!-- KPI cards -->
+  <rect x="236.5" y="140.5" width="84" height="56" rx="10" fill="#FFFFFF" stroke="#E6EDF5"/>
+  <rect x="247" y="152" width="30" height="5" rx="2.5" fill="#CFDCEB"/>
+  <rect x="247" y="164" width="48" height="10" rx="5" fill="#23395B"/>
+  <rect x="247" y="181" width="22" height="5" rx="2.5" fill="#A9CBEF"/>
+
+  <rect x="333.5" y="140.5" width="84" height="56" rx="10" fill="#FFFFFF" stroke="#E6EDF5"/>
+  <rect x="344" y="152" width="26" height="5" rx="2.5" fill="#CFDCEB"/>
+  <rect x="344" y="164" width="40" height="10" rx="5" fill="#23395B"/>
+  <polyline points="344,188 356,183 366,186 378,178 392,180 404,172" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="430.5" y="140.5" width="84" height="56" rx="10" fill="#FFFFFF" stroke="#E6EDF5"/>
+  <rect x="441" y="152" width="34" height="5" rx="2.5" fill="#CFDCEB"/>
+  <rect x="441" y="164" width="36" height="10" rx="5" fill="#23395B"/>
+  <rect x="441" y="180" width="34" height="9" rx="4.5" fill="#E3EFFB"/>
+  <path d="M449 187l4-4 4 4" stroke="#4A90D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="460" y="182.5" width="10" height="4" rx="2" fill="#4A90D9"/>
+
+  <!-- chart card -->
+  <rect x="236.5" y="208.5" width="278" height="136" rx="12" fill="#FFFFFF" stroke="#E6EDF5"/>
+  <rect x="250" y="222" width="62" height="6" rx="3" fill="#23395B" opacity="0.85"/>
+  <rect x="452" y="221" width="48" height="10" rx="5" fill="#F3F7FC"/>
+  <line x1="250" y1="328.5" x2="500" y2="328.5" stroke="#E6EDF5"/>
+  <rect x="254" y="294" width="16" height="34" rx="4" fill="#C9DEF4"/>
+  <rect x="284" y="276" width="16" height="52" rx="4" fill="#C9DEF4"/>
+  <rect x="314" y="288" width="16" height="40" rx="4" fill="#C9DEF4"/>
+  <rect x="344" y="264" width="16" height="64" rx="4" fill="#A9CBEF"/>
+  <rect x="374" y="278" width="16" height="50" rx="4" fill="#A9CBEF"/>
+  <rect x="404" y="252" width="16" height="76" rx="4" fill="#7FB1E6"/>
+  <rect x="434" y="266" width="16" height="62" rx="4" fill="#7FB1E6"/>
+  <rect x="464" y="242" width="16" height="86" rx="4" fill="#4A90D9"/>
+  <polyline points="262,284 292,266 322,278 352,254 382,268 412,242 442,256 472,232" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 0" opacity="0.55"/>
+  <circle cx="472" cy="232" r="4.5" fill="#FFFFFF" stroke="#2F6FB5" stroke-width="2"/>
+
+  <!-- POS receipt card -->
+  <g filter="url(#sh)">
+    <rect x="78" y="196" width="150" height="214" rx="16" fill="#FFFFFF"/>
+  </g>
+  <g clip-path="url(#pos)">
+    <rect x="78" y="196" width="150" height="46" fill="#4A90D9"/>
+  </g>
+  <rect x="92" y="212" width="54" height="6" rx="3" fill="#FFFFFF"/>
+  <rect x="92" y="224" width="34" height="4" rx="2" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="206" cy="219" r="9" fill="#FFFFFF" opacity="0.25"/>
+  <path d="M202 216h8l-1 6h-6z" fill="#FFFFFF"/>
+
+  <rect x="92" y="256" width="22" height="22" rx="6" fill="#DCE9F7"/>
+  <circle cx="103" cy="267" r="5" fill="#4A90D9"/>
+  <rect x="122" y="260" width="52" height="5" rx="2.5" fill="#23395B" opacity="0.8"/>
+  <rect x="122" y="270" width="30" height="4" rx="2" fill="#CFDCEB"/>
+  <rect x="192" y="262" width="22" height="6" rx="3" fill="#23395B"/>
+
+  <rect x="92" y="286" width="22" height="22" rx="6" fill="#FDF1DA"/>
+  <circle cx="103" cy="297" r="5" fill="#F2B84B"/>
+  <rect x="122" y="290" width="44" height="5" rx="2.5" fill="#23395B" opacity="0.8"/>
+  <rect x="122" y="300" width="26" height="4" rx="2" fill="#CFDCEB"/>
+  <rect x="192" y="292" width="22" height="6" rx="3" fill="#23395B"/>
+
+  <rect x="92" y="316" width="22" height="22" rx="6" fill="#DCE9F7"/>
+  <rect x="98" y="322" width="10" height="10" rx="2.5" fill="#7FB1E6"/>
+  <rect x="122" y="320" width="48" height="5" rx="2.5" fill="#23395B" opacity="0.8"/>
+  <rect x="122" y="330" width="34" height="4" rx="2" fill="#CFDCEB"/>
+  <rect x="192" y="322" width="22" height="6" rx="3" fill="#23395B"/>
+
+  <line x1="92" y1="350.5" x2="214" y2="350.5" stroke="#E6EDF5" stroke-dasharray="4 4"/>
+  <rect x="92" y="358" width="28" height="5" rx="2.5" fill="#CFDCEB"/>
+  <rect x="180" y="356" width="34" height="9" rx="4.5" fill="#23395B"/>
+  <rect x="92" y="374" width="122" height="24" rx="8" fill="#4A90D9"/>
+  <rect x="133" y="384" width="40" height="5" rx="2.5" fill="#FFFFFF"/>
+
+  <!-- storefront card -->
+  <g filter="url(#sh-sm)">
+    <rect x="470" y="40" width="104" height="98" rx="14" fill="#FFFFFF"/>
+  </g>
+  <g clip-path="url(#shop)">
+    <rect x="490" y="84" width="64" height="54" fill="#EEF4FB"/>
+  </g>
+  <rect x="484" y="56" width="76" height="18" rx="3" fill="#4A90D9"/>
+  <rect x="496.7" y="56" width="12.7" height="18" fill="#FFFFFF"/>
+  <rect x="522" y="56" width="12.7" height="18" fill="#FFFFFF"/>
+  <rect x="547.3" y="56" width="12.7" height="18" rx="0" fill="#FFFFFF"/>
+  <path d="M484 74a6.33 6.33 0 0 0 12.7 0" fill="#4A90D9"/>
+  <path d="M496.7 74a6.33 6.33 0 0 0 12.7 0" fill="#DCE9F7"/>
+  <path d="M509.3 74a6.33 6.33 0 0 0 12.7 0" fill="#4A90D9"/>
+  <path d="M522 74a6.33 6.33 0 0 0 12.7 0" fill="#DCE9F7"/>
+  <path d="M534.7 74a6.33 6.33 0 0 0 12.7 0" fill="#4A90D9"/>
+  <path d="M547.3 74a6.33 6.33 0 0 0 12.7 0" fill="#DCE9F7"/>
+  <rect x="484.5" y="56.5" width="75" height="17" rx="2.5" stroke="#2F6FB5" stroke-opacity="0.25"/>
+  <rect x="496" y="94" width="16" height="14" rx="3" fill="#A9CBEF"/>
+  <rect x="532" y="94" width="16" height="14" rx="3" fill="#A9CBEF"/>
+  <rect x="514" y="104" width="16" height="34" rx="3" fill="#4A90D9"/>
+  <circle cx="526" cy="122" r="1.6" fill="#FFFFFF"/>
+
+  <!-- offline badge -->
+  <g filter="url(#sh-sm)">
+    <rect x="404" y="374" width="160" height="42" rx="21" fill="#FFFFFF"/>
+  </g>
+  <circle cx="426" cy="395" r="12" fill="#4A90D9"/>
+  <path d="M420.5 395.5l3.8 3.8 7.2-7.6" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="446" y="386" width="86" height="7" rx="3.5" fill="#23395B"/>
+  <rect x="446" y="399" width="58" height="5" rx="2.5" fill="#CFDCEB"/>
+
+  <!-- accents (4-point stars echo the JCMD logo) -->
+  <path d="M112 104Q112 120 128 120Q112 120 112 136Q112 120 96 120Q112 120 112 104Z" fill="#F2B84B"/>
+  <path d="M572 300Q572 309 581 309Q572 309 572 318Q572 309 563 309Q572 309 572 300Z" fill="#F2B84B"/>
+  <path d="M332 30Q332 36 338 36Q332 36 332 42Q332 36 326 36Q332 36 332 30Z" fill="#4A90D9" opacity="0.6"/>
+  <circle cx="64" cy="330" r="4" fill="#4A90D9" opacity="0.45"/>
+  <circle cx="586" cy="208" r="7" stroke="#A9CBEF" stroke-width="2"/>
+  <circle cx="300" cy="448" r="5" fill="#A9CBEF"/>
+  <circle cx="44" cy="214" r="6" stroke="#A9CBEF" stroke-width="2"/>
+</svg>
