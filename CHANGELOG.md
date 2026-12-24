@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- `templates/lutong-bahay/`: a new website template for "Lutong Bahay ni Aling Nena", a fictional family karinderya in Calamba, Laguna. It follows the same structure as the other templates (the JCMD sample-site banner, `index.html`, `style.css` and `script.js`) with its own warm look: terracotta, deep red, warm yellow and cream, set in Fraunces, Figtree and Caveat.
+  - A hand-drawn SVG hero of rice and chicken adobo on a banana leaf, with a steaming bowl of sinigang on a woven bilao, under a fiesta banderitas strip.
+  - A menu-board section with 26 dishes in four groups (Ulam, Silog, Meryenda, Inumin), with ₱ prices, dotted leaders, short Taglish descriptions and a few badges, plus a bilao-order callout.
+  - A features row with four small SVG icons, an "Our Story" section with stats, and a Visit Us section with hours, a fictional address and contact details, and a simple illustrated map.
+  - The script adds an "ulam of the day" that changes by weekday and a "Bukas na / Sarado na" (open / closed) status, both in Philippine time. It also handles a hamburger menu (48px links, closes on link tap or Escape) and scroll reveal.
+  - Motion (reveal, rising steam, hover lifts and a bobbing map pin) only runs when reduced motion isn't requested, and all content stays visible without JavaScript.
+- A "Lutong Bahay ni Aling Nena" card in the Templates showcase on `index.html`, with a new `tag-clay` "Template · Eatery" tag, linking to the new template. The Templates grid is now 3 + 2 on desktop.
 - `privacy.html` (served at `/privacy`): a plain-language privacy policy in the main site's style, with the same nav look, footer, logo and palette. It covers the inquiry form and its fields, Formspree as the form processor, the fact that there are no analytics and no cookies, local storage (the future consent choice, and demo data that never leaves the device), the outside services the site relies on (GitHub Pages, Google Fonts, jsDelivr), no selling of data, and how to ask for an inquiry to be deleted. It ends with a "not legal advice" note. A "Privacy" link was added to the footers of `index.html`, `privacy.html` and `404.html`, and the page was added to `sitemap.xml`.
 - `js/analytics.js`: consent and analytics plumbing that is complete but switched off (`ANALYTICS_ENABLED = false`). It loads nothing external and sends nothing.
   - A consent API (`getConsent`, `setConsent`, `resetConsent`), stored in `localStorage` with try/catch.
@@ -35,6 +42,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `assets/illustrations/hero-dashboard.svg`: an original hero illustration in the brand palette (blue `#4A90D9`, navy and gold from the logo). It shows a sales dashboard, a POS receipt, a storefront and a "works offline" badge.
 
 ### Changed
+- Hero headline in `index.html`: "Everything I've built, live on the internet." now reads "Everything we've built, live on the internet.", matching JCMD's voice as a maker identity rather than one person.
+- Contact form success message in `index.html`: "Message sent! I'll get back to you within 24 hours." now reads "Message sent! We'll get back to you within 24 hours.", so all of JCMD's own copy speaks as a maker rather than one person.
 - Reduced-motion handling in `index.html`: looping animations (hero float, background blobs, badge pulse) now play once and stop instead of looping at near-zero duration, which could flicker. Animation and transition delays are also removed, so content appears immediately.
 - Mobile responsiveness pass on `index.html`, checked at 360, 390 and 768px. No horizontal overflow at any of them. Layout itself is unchanged:
   - Touch targets are at least 44px tall on phones (≤640px) and on any touch screen, tablets included. This covers the nav links, the mobile menu items, the hamburger button (now 44×44), all buttons (hero, project cards, ERP demos, Facebook), contact form inputs and select (submit 48px), the contact phone and email links, and the footer links.

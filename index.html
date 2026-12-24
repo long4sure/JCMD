@@ -370,6 +370,7 @@
     .tag-amber  { background: rgba(245,158,11,0.08); color: rgb(217,119,6); }
     .tag-green  { background: rgba(34,197,94,0.08); color: rgb(22,163,74); }
     .tag-rose   { background: rgba(244,63,94,0.08); color: rgb(225,29,72); }
+    .tag-clay   { background: rgba(200,85,61,0.10); color: rgb(169,67,46); }
 
     .card-title { font-size: 16px; font-weight: 700; color: var(--text); }
     .card-desc  { font-size: 13px; color: var(--muted); line-height: 1.6; flex: 1; }
@@ -611,7 +612,7 @@
         </div>
 
         <h1 class="hero-title">
-          Everything I've built,<br>
+          Everything we've built,<br>
           <span>live on the internet.</span>
         </h1>
         <p class="hero-desc">
@@ -1004,6 +1005,25 @@
         </div>
       </div>
 
+      <!-- Lutong Bahay ni Aling Nena -->
+      <div class="project-card reveal-s">
+        <div class="card-preview" style="background: linear-gradient(135deg, #5A1414 0%, #9E2A2B 55%, #C8553D 100%);">
+          <div class="browser-bar">
+            <div class="b-dots"><div class="b-dot r"></div><div class="b-dot y"></div><div class="b-dot g"></div></div>
+            <div class="b-url">Lutong Bahay — Template</div>
+          </div>
+          <i class="ti ti-soup" style="font-size: 52px; color: #F2B33D;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag tag-clay">Template · Eatery</span>
+          <div class="card-title">Lutong Bahay ni Aling Nena</div>
+          <div class="card-desc">Warm karinderya site with a menu-board layout, ulam of the day, open-now status, bilao orders, and a family story.</div>
+          <div class="card-actions">
+            <a href="templates/lutong-bahay/index.html" target="_blank" class="btn btn-ghost">Launch Demo <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -1196,7 +1216,7 @@
           headers: { Accept: 'application/json' },
         });
         if (res.ok) {
-          setStatus("Message sent! I'll get back to you within 24 hours.", 'success');
+          setStatus("Message sent! We'll get back to you within 24 hours.", 'success');
           track('inquiry_submitted', { project_type: type }); // project type only, never personal details
           form.reset();
         } else {

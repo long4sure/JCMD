@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lutong Bahay ni Aling Nena — Home-cooked Filipino Food, Calamba</title>
+  <meta name="description" content="Lutong Bahay ni Aling Nena is a family karinderya in Calamba, Laguna. Adobo, sinigang, silog and meryenda, cooked fresh every morning. Dine in, takeout or bilao orders.">
+  <meta name="theme-color" content="#C8553D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div style="background:#0b0b18;border-bottom:1px solid #1a1a32;padding:0.5rem 2rem;display:flex;flex-wrap:wrap;gap:0.4rem 1rem;justify-content:space-between;align-items:center;font-family:Space Mono,monospace;font-size:0.6rem;letter-spacing:0.12em;color:#6464a0;"><span>JCMD SAMPLE SITE — For demonstration purposes only</span><a href="../../index.html" style="color:#e8ff47;text-decoration:none;letter-spacing:0.1em;text-transform:uppercase;">← Back to JCMD</a></div>
+
+  <!-- NAV -->
+  <nav id="main-nav">
+    <a href="#top" class="nav-brand" aria-label="Lutong Bahay ni Aling Nena, back to top">
+      <span class="nav-brand-main">Lutong Bahay</span>
+      <span class="nav-brand-sub">ni Aling Nena</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#kwento">Our Story</a></li>
+      <li><a href="#bisita">Visit Us</a></li>
+      <li><a href="tel:+639175550142" class="nav-cta">Tumawag · Order</a></li>
+    </ul>
+    <button class="nav-ham" id="nav-ham" aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="#menu">Menu</a>
+    <a href="#kwento">Our Story</a>
+    <a href="#bisita">Visit Us</a>
+    <a href="tel:+639175550142" class="nav-mobile-cta">Tumawag · Order</a>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <svg class="banderitas" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 6 Q300 26 600 6 T1200 6" fill="none" stroke="#9E2A2B" stroke-width="2" opacity="0.5"/>
+      <g class="flags">
+        <path d="M20 9 L56 11 L38 44 Z" fill="#C8553D"/><path d="M80 13 L116 14 L98 47 Z" fill="#F2B33D"/>
+        <path d="M140 16 L176 17 L158 50 Z" fill="#9E2A2B"/><path d="M200 18 L236 18 L218 51 Z" fill="#F7E3C1"/>
+        <path d="M260 19 L296 19 L278 52 Z" fill="#C8553D"/><path d="M320 18 L356 18 L338 51 Z" fill="#F2B33D"/>
+        <path d="M380 17 L416 16 L398 49 Z" fill="#9E2A2B"/><path d="M440 14 L476 13 L458 46 Z" fill="#F7E3C1"/>
+        <path d="M500 11 L536 10 L518 43 Z" fill="#C8553D"/><path d="M560 8 L596 7 L578 40 Z" fill="#F2B33D"/>
+        <path d="M620 7 L656 8 L638 41 Z" fill="#9E2A2B"/><path d="M680 10 L716 11 L698 44 Z" fill="#F7E3C1"/>
+        <path d="M740 13 L776 14 L758 47 Z" fill="#C8553D"/><path d="M800 16 L836 17 L818 50 Z" fill="#F2B33D"/>
+        <path d="M860 18 L896 18 L878 51 Z" fill="#9E2A2B"/><path d="M920 19 L956 19 L938 52 Z" fill="#F7E3C1"/>
+        <path d="M980 18 L1016 18 L998 51 Z" fill="#C8553D"/><path d="M1040 17 L1076 16 L1058 49 Z" fill="#F2B33D"/>
+        <path d="M1100 14 L1136 13 L1118 46 Z" fill="#9E2A2B"/><path d="M1160 11 L1196 10 L1178 43 Z" fill="#F7E3C1"/>
+      </g>
+    </svg>
+
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker"><span class="open-dot" id="open-dot"></span><span id="open-status">Karinderya sa Brgy. Real, Calamba</span></p>
+        <h1 class="hero-title">Lutong bahay,<br><em>parang sa inyo&nbsp;lang.</em></h1>
+        <p class="hero-desc">
+          Home-cooked Filipino comfort food, made fresh every morning by Aling Nena and her family. Adobo, sinigang, silog at meryenda: sulit, mainit, at laging may kanin.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-red">Tingnan ang Menu</a>
+          <a href="#bisita" class="btn btn-outline">Bisitahin Kami</a>
+        </div>
+        <p class="hero-note">Ulam ng araw: <strong id="special-hero">Chicken Adobo</strong></p>
+      </div>
+
+      <div class="hero-art reveal">
+        <!-- Hand-authored illustration: rice and adobo on a banana leaf, sinigang on the side, on a woven bilao -->
+        <svg viewBox="0 0 520 480" role="img" aria-labelledby="hero-art-title">
+          <title id="hero-art-title">A plate of rice and chicken adobo on a banana leaf, with a steaming bowl of sinigang, on a woven bilao</title>
+          <defs>
+            <pattern id="weave" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <rect width="28" height="28" fill="#E8B46A"/>
+              <rect width="14" height="14" fill="#DDA055"/>
+              <rect x="14" y="14" width="14" height="14" fill="#DDA055"/>
+              <path d="M0 14 H28 M14 0 V28" stroke="#C98A42" stroke-width="1" opacity="0.5"/>
+            </pattern>
+            <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+              <stop offset="0" stop-color="#FBE3A6"/>
+              <stop offset="1" stop-color="#F6CF7E"/>
+            </radialGradient>
+            <linearGradient id="adobo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#9A3E22"/>
+              <stop offset="1" stop-color="#5E2414"/>
+            </linearGradient>
+            <linearGradient id="broth" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#E9C46A"/>
+              <stop offset="1" stop-color="#D8A94A"/>
+            </linearGradient>
+          </defs>
+
+          <!-- warm backdrop -->
+          <circle cx="260" cy="250" r="222" fill="url(#glow)"/>
+          <circle cx="260" cy="250" r="222" fill="none" stroke="#C8553D" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round" opacity="0.5"/>
+
+          <!-- bilao (woven tray) -->
+          <circle cx="258" cy="278" r="182" fill="url(#weave)"/>
+          <circle cx="258" cy="278" r="182" fill="none" stroke="#B8722F" stroke-width="12"/>
+          <circle cx="258" cy="278" r="170" fill="none" stroke="#9C5D24" stroke-width="2" opacity="0.45"/>
+
+          <!-- banana leaf -->
+          <path d="M92 300 C120 200 300 168 420 214 C440 222 448 236 436 250 C360 340 170 372 104 338 C90 330 88 314 92 300 Z" fill="#6F8E3E"/>
+          <path d="M100 318 C180 300 320 250 432 236" fill="none" stroke="#557030" stroke-width="3" stroke-linecap="round"/>
+          <path d="M150 300 L132 262 M196 288 L184 240 M244 274 L238 224 M292 260 L292 214 M340 248 L346 210 M386 240 L396 214" stroke="#88A853" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+
+          <!-- plate -->
+          <ellipse cx="238" cy="300" rx="146" ry="60" fill="#E9DCC6"/>
+          <ellipse cx="238" cy="294" rx="146" ry="60" fill="#FFFDF8"/>
+          <ellipse cx="238" cy="294" rx="116" ry="44" fill="#FFF6E6"/>
+          <path d="M100 286 Q238 250 376 286" fill="none" stroke="#fff" stroke-width="4" opacity="0.8" stroke-linecap="round"/>
+
+          <!-- rice mound -->
+          <path d="M146 306 C140 252 176 226 206 226 C240 226 268 252 262 306 Z" fill="#FFFFFF"/>
+          <path d="M146 306 C140 252 176 226 206 226 C240 226 268 252 262 306" fill="none" stroke="#EADDC6" stroke-width="2"/>
+          <g fill="#EFE4D1">
+            <ellipse cx="180" cy="262" rx="5" ry="2.4" transform="rotate(-20 180 262)"/>
+            <ellipse cx="204" cy="246" rx="5" ry="2.4" transform="rotate(15 204 246)"/>
+            <ellipse cx="226" cy="262" rx="5" ry="2.4" transform="rotate(-35 226 262)"/>
+            <ellipse cx="196" cy="282" rx="5" ry="2.4" transform="rotate(30 196 282)"/>
+            <ellipse cx="240" cy="286" rx="5" ry="2.4" transform="rotate(-10 240 286)"/>
+            <ellipse cx="166" cy="288" rx="5" ry="2.4" transform="rotate(10 166 288)"/>
+            <ellipse cx="218" cy="298" rx="5" ry="2.4" transform="rotate(-25 218 298)"/>
+          </g>
+
+          <!-- adobo sauce + pieces -->
+          <ellipse cx="300" cy="300" rx="62" ry="20" fill="#5A2414" opacity="0.55"/>
+          <path d="M262 296 C258 276 280 264 300 268 C318 272 324 290 314 302 C300 314 268 312 262 296 Z" fill="url(#adobo)"/>
+          <path d="M300 282 C298 262 322 254 340 262 C356 270 356 290 344 298 C330 306 304 300 300 282 Z" fill="url(#adobo)"/>
+          <path d="M286 310 C286 296 306 290 322 296 C336 302 334 316 322 320 C306 324 288 322 286 310 Z" fill="#7A2E1A"/>
+          <path d="M276 280 Q290 272 304 276" stroke="#C0663F" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/>
+          <path d="M312 268 Q326 262 338 268" stroke="#C0663F" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/>
+          <!-- bay leaf + garlic -->
+          <path d="M336 300 C348 288 368 288 374 296 C362 304 348 306 336 300 Z" fill="#7C7A36"/>
+          <path d="M338 300 L372 295" stroke="#5F5E26" stroke-width="1.2"/>
+          <ellipse cx="270" cy="314" rx="6" ry="4.5" fill="#F6E7C4"/>
+          <ellipse cx="352" cy="282" rx="5" ry="4" fill="#F6E7C4"/>
+
+          <!-- sinigang bowl -->
+          <ellipse cx="400" cy="232" rx="70" ry="16" fill="#9C5D24" opacity="0.35"/>
+          <path d="M332 196 C334 238 362 252 400 252 C438 252 466 238 468 196 Z" fill="#C8553D"/>
+          <path d="M342 210 C352 236 376 244 400 244" fill="none" stroke="#E07A5F" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+          <ellipse cx="400" cy="196" rx="68" ry="17" fill="#9E2A2B"/>
+          <ellipse cx="400" cy="196" rx="60" ry="13" fill="url(#broth)"/>
+          <!-- kangkong, tomato, labanos -->
+          <path d="M368 192 C376 184 390 186 392 194 C382 198 374 198 368 192 Z" fill="#5E7F32"/>
+          <path d="M406 200 C414 190 430 192 432 200 C422 205 412 205 406 200 Z" fill="#6F8E3E"/>
+          <circle cx="384" cy="201" r="7" fill="#D6453A"/><circle cx="384" cy="201" r="3.5" fill="#F08A6E"/>
+          <circle cx="420" cy="191" r="6" fill="#FFF8EC" stroke="#EAD8BE" stroke-width="1.5"/>
+          <!-- steam -->
+          <g class="steam" fill="none" stroke="#FFF8EC" stroke-width="4" stroke-linecap="round">
+            <path d="M380 172 C372 156 388 146 380 128"/>
+            <path d="M402 168 C394 150 412 140 402 118"/>
+            <path d="M424 172 C416 156 432 146 424 130"/>
+          </g>
+
+          <!-- kutsara at tinidor -->
+          <g transform="rotate(-18 110 360)">
+            <rect x="96" y="320" width="9" height="96" rx="4.5" fill="#BDB5AA"/>
+            <ellipse cx="100.5" cy="314" rx="14" ry="20" fill="#D4CDC3"/>
+            <ellipse cx="100.5" cy="312" rx="9" ry="14" fill="#E6E0D7"/>
+            <rect x="126" y="330" width="8" height="88" rx="4" fill="#BDB5AA"/>
+            <path d="M118 296 V318 Q118 330 130 330 Q142 330 142 318 V296" fill="none" stroke="#D4CDC3" stroke-width="5" stroke-linecap="round"/>
+            <path d="M126 296 V318 M134 296 V318" stroke="#D4CDC3" stroke-width="4" stroke-linecap="round"/>
+          </g>
+
+          <!-- price tag -->
+          <g transform="rotate(-6 430 380)">
+            <rect x="372" y="346" width="122" height="62" rx="10" fill="#FFF6E9" stroke="#9E2A2B" stroke-width="2.5"/>
+            <circle cx="383" cy="357" r="3.5" fill="#9E2A2B"/>
+            <text x="438" y="370" text-anchor="middle" font-family="Figtree, sans-serif" font-size="11.5" font-weight="700" fill="#9E2A2B" letter-spacing="0.6">ULAM + KANIN</text>
+            <text x="438" y="398" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="26" font-weight="800" fill="#2E1A16">₱85</text>
+          </g>
+
+          <!-- sparkles -->
+          <path d="M70 150 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z" fill="#C8553D" opacity="0.8"/>
+          <path d="M470 110 l3.5 8 8 3.5 -8 3.5 -3.5 8 -3.5 -8 -8 -3.5 8 -3.5 Z" fill="#9E2A2B" opacity="0.7"/>
+          <circle cx="120" cy="96" r="5" fill="#F2B33D"/>
+          <circle cx="458" cy="430" r="6" fill="#C8553D" opacity="0.6"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section class="features" aria-label="Why people come back">
+    <div class="feature reveal">
+      <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="18" fill="#F2B33D"/><circle cx="24" cy="24" r="13" fill="none" stroke="#C98A1E" stroke-width="2"/>
+        <path d="M19 33 V15 h6.5 a5 5 0 0 1 0 10 H19 M16 19 h16 M16 22.5 h16" fill="none" stroke="#7A3E0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h3>Sulit sa bulsa</h3>
+      <p>Ulam with rice from ₱70. Extra rice is ₱15, and the sabaw is always free.</p>
+    </div>
+    <div class="feature reveal">
+      <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M17 12 c-2 -3 2 -5 0 -8 M24 12 c-2 -3 2 -5 0 -8 M31 12 c-2 -3 2 -5 0 -8" fill="none" stroke="#C8553D" stroke-width="2.2" stroke-linecap="round"/>
+        <rect x="8" y="17" width="32" height="5" rx="2.5" fill="#9E2A2B"/>
+        <path d="M10 22 h28 v10 a8 8 0 0 1 -8 8 h-12 a8 8 0 0 1 -8 -8 Z" fill="#C8553D"/>
+        <path d="M4 26 h6 M38 26 h6" stroke="#9E2A2B" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <h3>Luto araw-araw</h3>
+      <p>Everything is cooked fresh from 5 AM. No reheated ulam from yesterday, ever.</p>
+    </div>
+    <div class="feature reveal">
+      <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M10 18 h28 l-3 22 h-22 Z" fill="#F7E3C1" stroke="#C8553D" stroke-width="2.4" stroke-linejoin="round"/>
+        <path d="M17 18 v-3 a7 7 0 0 1 14 0 v3" fill="none" stroke="#9E2A2B" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M17 28 h14" stroke="#C8553D" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <h3>Takeout ready</h3>
+      <p>Call or message ahead and we'll have it packed and warm when you arrive.</p>
+    </div>
+    <div class="feature reveal">
+      <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="26" r="17" fill="#E8B46A" stroke="#B8722F" stroke-width="2.4"/>
+        <path d="M13 21 l22 10 M13 31 l22 -10 M24 9 v34" stroke="#C98A42" stroke-width="1.6" opacity="0.8"/>
+        <circle cx="24" cy="26" r="7" fill="#F2B33D" stroke="#9E2A2B" stroke-width="2"/>
+      </svg>
+      <h3>Bilao orders</h3>
+      <p>Pancit and kakanin by the bilao for birthdays, meetings and handaan.</p>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <div class="section-head">
+      <p class="section-kicker reveal">Menu ngayong araw</p>
+      <h2 class="section-title reveal">What's cooking today</h2>
+      <p class="section-sub reveal">Prices include rice for all ulam and silog. Ask for extra sabaw, libre!</p>
+      <p class="chalk-note reveal" aria-live="polite">Special ngayon: <span id="special-menu">Chicken Adobo</span></p>
+    </div>
+
+    <div class="menu-board">
+      <article class="menu-cat reveal">
+        <header class="menu-cat-head">
+          <h3>Ulam</h3>
+          <span>with rice · served all day</span>
+        </header>
+        <ul class="menu-list">
+          <li class="mi"><div class="mi-row"><span class="mi-name">Chicken Adobo <b class="mi-tag">Best seller</b></span><span class="mi-dots"></span><span class="mi-price">₱85</span></div><p class="mi-desc">Slow-simmered in suka, toyo and lots of garlic. Mas masarap kinabukasan, pero ubos na agad.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Sinigang na Baboy</span><span class="mi-dots"></span><span class="mi-price">₱95</span></div><p class="mi-desc">Pork ribs in a sour sampalok broth with kangkong, labanos and gabi.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Kare-Kare <b class="mi-tag mi-tag-yellow">Sabado lang</b></span><span class="mi-dots"></span><span class="mi-price">₱125</span></div><p class="mi-desc">Oxtail and tripe in a thick peanut sauce, with bagoong on the side.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Bicol Express</span><span class="mi-dots"></span><span class="mi-price">₱90</span></div><p class="mi-desc">Pork in creamy gata with siling haba. Medyo maanghang.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Lechon Kawali</span><span class="mi-dots"></span><span class="mi-price">₱110</span></div><p class="mi-desc">Crispy pork belly with sweet liver sarsa or spiced vinegar.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Pinakbet</span><span class="mi-dots"></span><span class="mi-price">₱75</span></div><p class="mi-desc">Kalabasa, sitaw, talong and ampalaya with bagoong and a little bagnet.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Ginataang Kalabasa at Sitaw</span><span class="mi-dots"></span><span class="mi-price">₱70</span></div><p class="mi-desc">Squash and string beans in coconut milk, with shrimp.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Paksiw na Bangus</span><span class="mi-dots"></span><span class="mi-price">₱85</span></div><p class="mi-desc">Milkfish stewed in vinegar, ginger and ampalaya.</p></li>
+        </ul>
+      </article>
+
+      <article class="menu-cat reveal">
+        <header class="menu-cat-head">
+          <h3>Silog</h3>
+          <span>sinangag + itlog · 6 AM to 11 AM</span>
+        </header>
+        <ul class="menu-list">
+          <li class="mi"><div class="mi-row"><span class="mi-name">Tapsilog <b class="mi-tag">Paborito</b></span><span class="mi-dots"></span><span class="mi-price">₱95</span></div><p class="mi-desc">House-cured beef tapa, garlic rice and a sunny-side-up egg.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Longsilog</span><span class="mi-dots"></span><span class="mi-price">₱85</span></div><p class="mi-desc">Garlicky longganisang Lucban, the way Laguna likes it.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Tocilog</span><span class="mi-dots"></span><span class="mi-price">₱85</span></div><p class="mi-desc">Sweet homemade pork tocino, caramelised on the kawali.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Bangsilog</span><span class="mi-dots"></span><span class="mi-price">₱100</span></div><p class="mi-desc">Daing na bangus, marinated overnight in suka and garlic.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Cornsilog</span><span class="mi-dots"></span><span class="mi-price">₱75</span></div><p class="mi-desc">Corned beef sautéed with onions and potatoes.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Hotsilog</span><span class="mi-dots"></span><span class="mi-price">₱70</span></div><p class="mi-desc">Red hotdogs, crispy edges. Para sa mga bata at batang-isip.</p></li>
+        </ul>
+      </article>
+
+      <article class="menu-cat reveal">
+        <header class="menu-cat-head">
+          <h3>Meryenda</h3>
+          <span>pang-hapon · 2 PM onwards</span>
+        </header>
+        <ul class="menu-list">
+          <li class="mi"><div class="mi-row"><span class="mi-name">Pancit Bihon Guisado</span><span class="mi-dots"></span><span class="mi-price">₱60</span></div><p class="mi-desc">With chicken, pork and vegetables. Squeeze of calamansi, of course.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Palabok</span><span class="mi-dots"></span><span class="mi-price">₱65</span></div><p class="mi-desc">Rice noodles in shrimp sauce with chicharon, egg and tinapa flakes.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Lugaw with Egg</span><span class="mi-dots"></span><span class="mi-price">₱45</span></div><p class="mi-desc">Ginger rice porridge with toasted garlic. Add tokwa't baboy for ₱30.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Lumpiang Shanghai <span class="mi-qty">(10 pcs)</span></span><span class="mi-dots"></span><span class="mi-price">₱60</span></div><p class="mi-desc">Hand-rolled every morning, served with sweet chili sauce.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Turon <span class="mi-qty">(2 pcs)</span></span><span class="mi-dots"></span><span class="mi-price">₱30</span></div><p class="mi-desc">Saba and langka in a crispy wrapper with caramelised sugar.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Puto at Kutsinta <span class="mi-qty">(4 pcs)</span></span><span class="mi-dots"></span><span class="mi-price">₱30</span></div><p class="mi-desc">Steamed rice cakes with grated niyog.</p></li>
+        </ul>
+      </article>
+
+      <article class="menu-cat reveal">
+        <header class="menu-cat-head">
+          <h3>Inumin</h3>
+          <span>pampalamig at pampainit</span>
+        </header>
+        <ul class="menu-list">
+          <li class="mi"><div class="mi-row"><span class="mi-name">Sago't Gulaman</span><span class="mi-dots"></span><span class="mi-price">₱25</span></div><p class="mi-desc">Brown sugar syrup, pearls and gulaman over ice.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Buko Juice</span><span class="mi-dots"></span><span class="mi-price">₱35</span></div><p class="mi-desc">Fresh young coconut from the palengke, with strips of meat.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Calamansi Juice</span><span class="mi-dots"></span><span class="mi-price">₱25</span></div><p class="mi-desc">Freshly squeezed, lightly sweetened. Hot or cold.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Kapeng Barako</span><span class="mi-dots"></span><span class="mi-price">₱30</span></div><p class="mi-desc">Strong Batangas coffee, brewed in a kaldero. Matapang talaga.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Iced Tea <span class="mi-qty">(pitcher ₱60)</span></span><span class="mi-dots"></span><span class="mi-price">₱20</span></div><p class="mi-desc">House-brewed, not too sweet.</p></li>
+          <li class="mi"><div class="mi-row"><span class="mi-name">Softdrinks</span><span class="mi-dots"></span><span class="mi-price">₱25</span></div><p class="mi-desc">Ice-cold, in bottles. Ask what's in the ref.</p></li>
+        </ul>
+      </article>
+    </div>
+
+    <aside class="bilao reveal">
+      <div class="bilao-text">
+        <h3>May handaan? Mag-order ng bilao.</h3>
+        <p>Pancit bihon or palabok good for 10–15 people, from ₱650. Puto, kutsinta and turon trays too. Order at least a day ahead.</p>
+      </div>
+      <a href="tel:+639175550142" class="btn btn-yellow">Call to Order</a>
+    </aside>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="story" id="kwento">
+    <div class="story-inner">
+      <div class="story-text">
+        <p class="section-kicker reveal">Our story</p>
+        <h2 class="section-title reveal">It started with a window and a kaldero.</h2>
+        <p class="reveal">In 1998, Aling Nena began selling a few ulam from her kitchen window on Rizal Street. Tricycle drivers and factory workers on the early shift came first, then their families, then half the barangay.</p>
+        <p class="reveal">Today the window is a small dining room with six tables, and her daughter Tess runs the kitchen. The recipes haven't changed: the same adobo, the same sinigang, cooked the same way every morning. Walang shortcuts, walang vetsin overload. Just honest food at a fair price.</p>
+        <blockquote class="story-quote reveal">
+          “Kung ano'ng niluluto ko para sa pamilya ko, 'yun din ang ihahain ko sa inyo.”
+          <cite>Aling Nena</cite>
+        </blockquote>
+      </div>
+      <div class="story-stats reveal" aria-label="Lutong Bahay in numbers">
+        <div class="stat"><span class="stat-num">1998</span><span class="stat-label">Nagsimula sa bintana</span></div>
+        <div class="stat"><span class="stat-num">8</span><span class="stat-label">Ulam cooked daily</span></div>
+        <div class="stat"><span class="stat-num">₱85</span><span class="stat-label">Average plate with rice</span></div>
+        <div class="stat"><span class="stat-num">5 AM</span><span class="stat-label">Kitchen starts cooking</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT US -->
+  <section class="visit" id="bisita">
+    <div class="section-head">
+      <p class="section-kicker reveal">Visit us</p>
+      <h2 class="section-title reveal">Dito kami, sa tapat ng Barangay Hall.</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card reveal">
+        <h3>Oras</h3>
+        <ul class="hours">
+          <li><span>Lunes – Sabado</span><span>6:00 AM – 8:00 PM</span></li>
+          <li><span>Linggo</span><span>6:00 AM – 2:00 PM</span></li>
+          <li><span>Holidays</span><span>Open, except Pasko at Bagong Taon</span></li>
+        </ul>
+        <p class="visit-note">Silog is served 6–11 AM. Most ulam sells out by 2 PM, kaya agahan n'yo!</p>
+      </div>
+      <div class="visit-card reveal">
+        <h3>Address at contact</h3>
+        <dl class="contact">
+          <div><dt>Address</dt><dd>12 Rizal Street, Brgy. Real<br>Calamba City, Laguna</dd></div>
+          <div><dt>Phone / Viber</dt><dd><a href="tel:+639175550142">0917 555 0142</a></dd></div>
+          <div><dt>Facebook</dt><dd>Lutong Bahay ni Aling Nena</dd></div>
+          <div><dt>Payment</dt><dd>Cash, GCash and Maya</dd></div>
+        </dl>
+      </div>
+      <div class="visit-map reveal" aria-label="Simple map: Lutong Bahay is on Rizal Street, across from the Barangay Hall, near the public market">
+        <svg viewBox="0 0 360 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="360" height="280" rx="18" fill="#FBEBD0"/>
+          <path d="M0 214 C80 196 140 236 220 222 C280 212 320 226 360 218 V280 H0 Z" fill="#BFD7DE" opacity="0.8"/>
+          <text x="300" y="258" text-anchor="middle" font-family="Figtree, sans-serif" font-size="11" font-weight="600" fill="#5C8794">Laguna de Bay</text>
+          <path d="M0 120 H360" stroke="#fff" stroke-width="20"/>
+          <path d="M150 0 V210" stroke="#fff" stroke-width="16"/>
+          <path d="M270 0 C266 60 262 120 270 205" stroke="#fff" stroke-width="12"/>
+          <text x="40" y="112" font-family="Figtree, sans-serif" font-size="11" font-weight="700" fill="#9A7B5C">RIZAL ST.</text>
+          <text x="140" y="40" font-family="Figtree, sans-serif" font-size="11" font-weight="700" fill="#9A7B5C" transform="rotate(-90 140 40)" text-anchor="end">MABINI ST.</text>
+          <rect x="176" y="58" width="68" height="44" rx="6" fill="#E9D2AE"/>
+          <text x="210" y="84" text-anchor="middle" font-family="Figtree, sans-serif" font-size="10" font-weight="700" fill="#7D5A3A">Brgy. Hall</text>
+          <rect x="30" y="140" width="90" height="48" rx="6" fill="#E9D2AE"/>
+          <text x="75" y="168" text-anchor="middle" font-family="Figtree, sans-serif" font-size="10" font-weight="700" fill="#7D5A3A">Palengke</text>
+          <rect x="290" y="30" width="54" height="60" rx="6" fill="#E9D2AE"/>
+          <text x="317" y="64" text-anchor="middle" font-family="Figtree, sans-serif" font-size="10" font-weight="700" fill="#7D5A3A">Simbahan</text>
+          <g class="map-pin">
+            <ellipse cx="206" cy="160" rx="12" ry="4" fill="#9E2A2B" opacity="0.25"/>
+            <path d="M206 158 C194 142 186 134 186 122 a20 20 0 0 1 40 0 C226 134 218 142 206 158 Z" fill="#C8553D" stroke="#9E2A2B" stroke-width="2"/>
+            <circle cx="206" cy="122" r="7" fill="#FFF6E9"/>
+          </g>
+          <rect x="226" y="134" width="112" height="28" rx="14" fill="#2E1A16"/>
+          <text x="282" y="152" text-anchor="middle" font-family="Figtree, sans-serif" font-size="11" font-weight="700" fill="#FFF6E9">Lutong Bahay</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">Lutong Bahay <span>ni Aling Nena</span></div>
+    <p class="footer-tag">Kain na! Busog ka na, sulit pa.</p>
+    <div class="footer-copy">© 2026 Lutong Bahay ni Aling Nena · A JCMD Sample Site</div>
+    <div class="footer-credit">Website by <a href="../../index.html">JCMD</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
