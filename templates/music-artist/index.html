@@ -381,9 +381,7 @@
     <div class="booking-form reveal">
       <div class="form-title-art">Hit Me Up</div>
       <p class="form-sub">For bookings, features, or collabs — drop a message. I'll get back to you.</p>
-      <form id="booking-form" action="https://formspree.io/f/xgodvrne" method="POST" novalidate>
-        <input type="hidden" name="_subject" value="Long Live Booking / Collab Inquiry"/>
-        <input type="hidden" name="_replyto" id="br-email"/>
+      <form id="booking-form" novalidate>
         <div class="form-row">
           <div class="form-group">
             <label class="form-label" for="br-name">Your Name *</label>
@@ -410,7 +408,7 @@
           <textarea class="form-textarea" id="br-msg" name="message" placeholder="Tell me about the show, project, or idea…" required></textarea>
         </div>
         <button class="form-submit" type="submit" id="br-submit">Send It →</button>
-        <p class="form-status" id="br-status"></p>
+        <p class="form-status" id="br-status" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>

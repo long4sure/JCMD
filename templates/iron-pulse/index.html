@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iron Pulse Fitness — Strength, HIIT &amp; Boxing Gym in Calamba</title>
+  <meta name="description" content="Iron Pulse Fitness is a strength and conditioning gym in Calamba, Laguna. Coached classes, open 5 AM to 11 PM, and a free 3-day trial. Walang shortcut, puro reps.">
+  <meta name="theme-color" content="#0D0E10">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div style="background:#0b0b18;border-bottom:1px solid #1a1a32;padding:0.5rem 2rem;display:flex;flex-wrap:wrap;gap:0.4rem 1rem;justify-content:space-between;align-items:center;font-family:Space Mono,monospace;font-size:0.6rem;letter-spacing:0.12em;color:#6464a0;"><span>JCMD SAMPLE SITE — For demonstration purposes only</span><a href="../../index.html" style="color:#e8ff47;text-decoration:none;letter-spacing:0.1em;text-transform:uppercase;">← Back to JCMD</a></div>
+
+  <!-- NAV -->
+  <nav id="main-nav">
+    <a href="#top" class="nav-brand" aria-label="Iron Pulse Fitness, back to top">
+      <svg class="nav-mark" viewBox="0 0 40 24" aria-hidden="true"><path d="M1 12 H11 L15 3 L21 21 L25 12 H39" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="nav-brand-text">Iron <b>Pulse</b></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#classes">Classes</a></li>
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="#coaches">Coaches</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="#trial" class="nav-cta">Free Trial</a></li>
+    </ul>
+    <button class="nav-ham" id="nav-ham" aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="#classes">Classes</a>
+    <a href="#plans">Plans</a>
+    <a href="#coaches">Coaches</a>
+    <a href="#visit">Visit</a>
+    <a href="#trial" class="nav-mobile-cta">Claim Free Trial</a>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker"><span class="open-dot" id="open-dot"></span><span id="open-status">Strength &amp; conditioning gym · Calamba</span></p>
+        <h1 class="hero-title">Walang shortcut.<br><span class="hl">Puro reps.</span></h1>
+        <p class="hero-desc">
+          Coached strength, conditioning and boxing for every level, from your first deadlift to your next PR. Open early, open late, at walang judgment sa gym floor.
+        </p>
+        <div class="hero-actions">
+          <a href="#plans" class="btn btn-lime">Join Now</a>
+          <a href="#classes" class="btn btn-ghost">See Classes</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>Active members</dt><dd>1,200+</dd></div>
+          <div><dt>Classes / week</dt><dd>42</dd></div>
+          <div><dt>Doors open</dt><dd>5 AM</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-art reveal">
+        <!-- Hand-authored illustration: a loaded barbell with a pulse line running through it -->
+        <svg viewBox="0 0 560 460" role="img" aria-labelledby="hero-art-title">
+          <title id="hero-art-title">A loaded barbell with an electric-lime heartbeat line running through it</title>
+          <defs>
+            <pattern id="hazard" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <rect width="22" height="22" fill="#16181C"/>
+              <rect width="11" height="22" fill="#1D2025"/>
+            </pattern>
+            <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#E7EAEE"/>
+              <stop offset="0.5" stop-color="#A9AFB7"/>
+              <stop offset="1" stop-color="#6E747C"/>
+            </linearGradient>
+            <linearGradient id="plate" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#22252B"/>
+              <stop offset="0.5" stop-color="#30343B"/>
+              <stop offset="1" stop-color="#1B1D22"/>
+            </linearGradient>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#C8FF2E" stop-opacity="0.22"/>
+              <stop offset="1" stop-color="#C8FF2E" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <!-- backdrop: slanted hazard panel + glow -->
+          <path d="M70 40 H520 L490 420 H40 Z" fill="url(#hazard)"/>
+          <path d="M70 40 H520 L490 420 H40 Z" fill="none" stroke="#2A2D33" stroke-width="2"/>
+          <ellipse cx="280" cy="236" rx="250" ry="170" fill="url(#glow)"/>
+          <!-- grid ticks -->
+          <g stroke="#2E3238" stroke-width="2">
+            <path d="M96 80 H136 M96 110 H120 M96 140 H136"/>
+            <path d="M444 360 H484 M460 330 H484 M444 300 H484"/>
+          </g>
+
+          <!-- pulse line (drawn behind the bar) -->
+          <path class="pulse-line" d="M20 236 H150 L176 236 L196 150 L222 320 L246 196 L262 236 H300 L318 236 L334 120 L356 352 L376 236 H540"
+                fill="none" stroke="#C8FF2E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+
+          <!-- bar -->
+          <rect x="60" y="228" width="440" height="16" rx="8" fill="url(#steel)"/>
+          <rect x="60" y="230" width="440" height="3" rx="1.5" fill="#fff" opacity="0.55"/>
+          <!-- knurling -->
+          <g stroke="#7D838B" stroke-width="1.5" opacity="0.7">
+            <path d="M232 230 V242 M240 230 V242 M248 230 V242 M256 230 V242 M304 230 V242 M312 230 V242 M320 230 V242 M328 230 V242"/>
+          </g>
+
+          <!-- left plates -->
+          <rect x="66" y="208" width="14" height="56" rx="3" fill="url(#steel)"/>
+          <rect x="82" y="150" width="30" height="172" rx="7" fill="url(#plate)" stroke="#3A3E46" stroke-width="2"/>
+          <rect x="114" y="164" width="26" height="144" rx="6" fill="url(#plate)" stroke="#3A3E46" stroke-width="2"/>
+          <rect x="142" y="184" width="18" height="104" rx="5" fill="#C8FF2E"/>
+          <rect x="162" y="204" width="12" height="64" rx="4" fill="url(#steel)"/>
+          <!-- right plates -->
+          <rect x="480" y="208" width="14" height="56" rx="3" fill="url(#steel)"/>
+          <rect x="448" y="150" width="30" height="172" rx="7" fill="url(#plate)" stroke="#3A3E46" stroke-width="2"/>
+          <rect x="420" y="164" width="26" height="144" rx="6" fill="url(#plate)" stroke="#3A3E46" stroke-width="2"/>
+          <rect x="400" y="184" width="18" height="104" rx="5" fill="#C8FF2E"/>
+          <rect x="386" y="204" width="12" height="64" rx="4" fill="url(#steel)"/>
+          <!-- plate labels -->
+          <text x="97" y="174" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-size="15" font-weight="800" fill="#8C939C">20</text>
+          <text x="463" y="174" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-size="15" font-weight="800" fill="#8C939C">20</text>
+
+          <!-- PR badge -->
+          <g transform="rotate(-8 430 96)">
+            <rect x="372" y="66" width="128" height="58" rx="6" fill="#C8FF2E"/>
+            <text x="436" y="90" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" font-weight="800" fill="#0D0E10" letter-spacing="1.5">NEW PR</text>
+            <text x="436" y="115" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-size="26" font-weight="900" fill="#0D0E10">140 KG</text>
+          </g>
+          <!-- heart-rate chip -->
+          <g transform="translate(92 352)">
+            <rect width="150" height="46" rx="23" fill="#0D0E10" stroke="#2E3238" stroke-width="2"/>
+            <path class="heart" d="M27 30 C14 21 13 13 19 10 C23 8 27 11 27 14 C27 11 31 8 35 10 C41 13 40 21 27 30 Z" fill="#FF4D3D"/>
+            <text x="50" y="29" font-family="Big Shoulders Display, Impact, sans-serif" font-size="20" font-weight="800" fill="#F3F4F1">152 BPM</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- STRIPE -->
+  <div class="stripe" aria-hidden="true">
+    <span>Strength</span><i></i><span>HIIT</span><i></i><span>Boxing</span><i></i><span>Spin</span><i></i><span>Functional</span><i></i><span>Yoga</span>
+  </div>
+
+  <!-- CLASSES -->
+  <section class="classes" id="classes">
+    <div class="section-head">
+      <p class="section-kicker reveal">Classes &amp; programs</p>
+      <h2 class="section-title reveal">Pick your fight.</h2>
+      <p class="section-sub reveal">42 coached classes every week, all included in Monthly and Annual plans. Beginners welcome in every class: we scale it, you show up.</p>
+    </div>
+    <div class="class-grid">
+      <article class="class-card reveal">
+        <svg class="class-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24 H42" stroke="#C8FF2E" stroke-width="4" stroke-linecap="round"/><rect x="9" y="13" width="7" height="22" rx="2" fill="#F3F4F1"/><rect x="32" y="13" width="7" height="22" rx="2" fill="#F3F4F1"/><rect x="4" y="18" width="4" height="12" rx="1.5" fill="#9AA0A6"/><rect x="40" y="18" width="4" height="12" rx="1.5" fill="#9AA0A6"/></svg>
+        <div class="class-meta"><span class="class-len">60 min</span><span class="intensity" aria-label="Intensity 3 of 3"><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+        <h3>Strength Lab</h3>
+        <p>Squat, bench and deadlift with a coach watching every rep. Progressive programming that actually adds kilos to the bar.</p>
+        <p class="class-when">Mon · Wed · Fri — 6 AM &amp; 7 PM</p>
+      </article>
+      <article class="class-card reveal">
+        <svg class="class-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M27 4 L11 27 H23 L20 44 L37 19 H25 Z" fill="#C8FF2E" stroke="#C8FF2E" stroke-width="2" stroke-linejoin="round"/></svg>
+        <div class="class-meta"><span class="class-len">45 min</span><span class="intensity" aria-label="Intensity 3 of 3"><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+        <h3>HIIT Burn</h3>
+        <p>Short, savage intervals with kettlebells, sleds and bodyweight. You'll be gasping by minute ten and grinning by the end.</p>
+        <p class="class-when">Tue · Thu — 6 AM · Sat — 8 AM</p>
+      </article>
+      <article class="class-card reveal">
+        <svg class="class-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 20 C14 12 20 8 27 8 C35 8 40 13 40 21 V30 C40 35 36 39 31 39 H20 C16 39 13 36 13 32 Z" fill="#FF4D3D"/><path d="M13 26 H24 C27 26 28 23 26 21" fill="none" stroke="#0D0E10" stroke-width="2.5" stroke-linecap="round"/><rect x="15" y="38" width="22" height="6" rx="2" fill="#F3F4F1"/></svg>
+        <div class="class-meta"><span class="class-len">60 min</span><span class="intensity" aria-label="Intensity 2 of 3"><i class="on"></i><i class="on"></i><i></i></span></div>
+        <h3>Boxing Basics</h3>
+        <p>Stance, footwork, combos and pad work. Gloves and wraps are free to borrow, so walang dahilan para hindi subukan.</p>
+        <p class="class-when">Mon · Wed — 7 PM · Sat — 10 AM</p>
+      </article>
+      <article class="class-card reveal">
+        <svg class="class-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="12" cy="33" r="8" fill="none" stroke="#F3F4F1" stroke-width="3"/><circle cx="36" cy="33" r="8" fill="none" stroke="#F3F4F1" stroke-width="3"/><path d="M12 33 L20 18 H32 L36 33 M20 18 L26 33 H12 M18 12 H24 M30 12 L32 18" fill="none" stroke="#C8FF2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="class-meta"><span class="class-len">45 min</span><span class="intensity" aria-label="Intensity 2 of 3"><i class="on"></i><i class="on"></i><i></i></span></div>
+        <h3>Spin Rush</h3>
+        <p>Twenty bikes, dim lights and a playlist that won't let you coast. Rhythm rides and climbs for serious cardio.</p>
+        <p class="class-when">Tue · Thu — 7 PM · Sun — 9 AM</p>
+      </article>
+      <article class="class-card reveal">
+        <svg class="class-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 15 C17 10 31 10 31 15" fill="none" stroke="#F3F4F1" stroke-width="3.5" stroke-linecap="round"/><path d="M12 22 C12 16 36 16 36 22 L34 38 C33 42 30 44 24 44 C18 44 15 42 14 38 Z" fill="#C8FF2E"/><rect x="18" y="26" width="12" height="4" rx="2" fill="#0D0E10" opacity="0.4"/></svg>
+        <div class="class-meta"><span class="class-len">50 min</span><span class="intensity" aria-label="Intensity 2 of 3"><i class="on"></i><i class="on"></i><i></i></span></div>
+        <h3>Functional Fit</h3>
+        <p>Carries, pulls, rotations and mobility, so lifting the balikbayan box or chasing the kids feels easy.</p>
+        <p class="class-when">Daily — 12 NN &amp; 6 PM</p>
+      </article>
+      <article class="class-card reveal">
+        <svg class="class-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="10" r="5" fill="#C8FF2E"/><path d="M24 16 V30 M24 21 L10 16 M24 21 L38 16 M24 30 L14 42 M24 30 L34 42" fill="none" stroke="#F3F4F1" stroke-width="3.2" stroke-linecap="round"/><path d="M6 44 H42" stroke="#9AA0A6" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <div class="class-meta"><span class="class-len">60 min</span><span class="intensity" aria-label="Intensity 1 of 3"><i class="on"></i><i></i><i></i></span></div>
+        <h3>Yoga &amp; Recovery</h3>
+        <p>Stretch, breathe and reset. The class your hamstrings beg for the morning after leg day.</p>
+        <p class="class-when">Sat · Sun — 7 AM · Wed — 8 PM</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section class="plans" id="plans">
+    <div class="section-head">
+      <p class="section-kicker reveal">Membership</p>
+      <h2 class="section-title reveal">Simple plans. No hidden fees.</h2>
+      <p class="section-sub reveal">No joining fee, no lock-in contracts on Monthly. Students and seniors get 15% off Monthly with a valid ID.</p>
+    </div>
+    <div class="plan-grid">
+      <article class="plan reveal">
+        <h3 class="plan-name">Walk-in</h3>
+        <p class="plan-for">Para sa sumusubok o dumadaan lang</p>
+        <p class="plan-price"><span class="cur">₱</span>150<span class="per">/ day</span></p>
+        <ul class="plan-list">
+          <li>Full gym floor access</li>
+          <li>Lockers and hot showers</li>
+          <li>Free towel</li>
+          <li class="no">Group classes</li>
+          <li class="no">Coach programming</li>
+        </ul>
+        <a href="#visit" class="btn btn-ghost plan-btn">Walk in today</a>
+      </article>
+      <article class="plan plan-pop reveal">
+        <p class="plan-badge">Most popular</p>
+        <h3 class="plan-name">Monthly</h3>
+        <p class="plan-for">Para sa seryoso sa progress</p>
+        <p class="plan-price"><span class="cur">₱</span>1,499<span class="per">/ month</span></p>
+        <ul class="plan-list">
+          <li>Unlimited gym floor, 5 AM–11 PM</li>
+          <li>All 42 group classes a week</li>
+          <li>Free fitness assessment</li>
+          <li>1 personal training intro session</li>
+          <li>2 guest passes a month</li>
+        </ul>
+        <a href="#trial" class="btn btn-lime plan-btn">Start Monthly</a>
+      </article>
+      <article class="plan reveal">
+        <h3 class="plan-name">Annual</h3>
+        <p class="plan-for">Para sa all-in na sa lifestyle</p>
+        <p class="plan-price"><span class="cur">₱</span>14,999<span class="per">/ year</span></p>
+        <ul class="plan-list">
+          <li>Everything in Monthly</li>
+          <li>About 2 months free vs. Monthly</li>
+          <li>4 personal training sessions</li>
+          <li>Freeze up to 30 days a year</li>
+          <li>Iron Pulse dri-fit shirt</li>
+        </ul>
+        <a href="#trial" class="btn btn-ghost plan-btn">Go Annual</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- WHY + COACHES -->
+  <section class="why" id="coaches">
+    <div class="section-head">
+      <p class="section-kicker reveal">Why Iron Pulse</p>
+      <h2 class="section-title reveal">Coaches who actually coach.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 L40 10 V22 C40 33 33 41 24 44 C15 41 8 33 8 22 V10 Z" fill="none" stroke="#C8FF2E" stroke-width="3" stroke-linejoin="round"/><path d="M16 24 L22 30 L33 18" fill="none" stroke="#F3F4F1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Certified coaches</h3>
+        <p>Every coach holds a recognised strength or fitness certification and first-aid training.</p>
+      </div>
+      <div class="why-item reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="26" r="17" fill="none" stroke="#F3F4F1" stroke-width="3"/><path d="M24 15 V26 L32 31" fill="none" stroke="#C8FF2E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 4 H29" stroke="#F3F4F1" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>Open early &amp; late</h3>
+        <p>5 AM to 11 PM on weekdays. Train before your shift or after traffic, whichever comes first.</p>
+      </div>
+      <div class="why-item reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="16" width="36" height="26" rx="3" fill="none" stroke="#F3F4F1" stroke-width="3"/><path d="M6 24 H42 M24 16 V42" stroke="#C8FF2E" stroke-width="3"/><path d="M24 16 C18 6 10 10 16 16 M24 16 C30 6 38 10 32 16" fill="none" stroke="#C8FF2E" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>Free 3-day trial</h3>
+        <p>Try the gym floor and any class for three days. No card needed, no hard sell after.</p>
+      </div>
+      <div class="why-item reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 30 C10 20 18 14 24 6 C30 14 38 20 38 30 A14 14 0 0 1 10 30 Z" fill="none" stroke="#F3F4F1" stroke-width="3" stroke-linejoin="round"/><path d="M18 32 C18 27 22 25 24 21 C26 25 30 27 30 32 A6 6 0 0 1 18 32 Z" fill="#C8FF2E"/></svg>
+        <h3>Clean &amp; air-conditioned</h3>
+        <p>Equipment wiped down every hour, hot showers, and aircon strong enough for Laguna summers.</p>
+      </div>
+    </div>
+
+    <div class="coach-row">
+      <article class="coach reveal">
+        <svg class="coach-avatar" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#C8FF2E"/><text x="32" y="41" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-size="26" font-weight="900" fill="#0D0E10">MG</text></svg>
+        <div><h3>Coach Migs</h3><p class="coach-role">Head coach · Strength &amp; powerlifting</p><p>Former varsity thrower. Will fix your squat depth whether you asked or not.</p></div>
+      </article>
+      <article class="coach reveal">
+        <svg class="coach-avatar" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#FF4D3D"/><text x="32" y="41" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-size="26" font-weight="900" fill="#0D0E10">RA</text></svg>
+        <div><h3>Coach Ria</h3><p class="coach-role">HIIT &amp; boxing</p><p>Amateur boxer and the loudest voice in the room. Her 6 AM HIIT is always full.</p></div>
+      </article>
+      <article class="coach reveal">
+        <svg class="coach-avatar" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#F3F4F1"/><text x="32" y="41" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-size="26" font-weight="900" fill="#0D0E10">JN</text></svg>
+        <div><h3>Coach Jun</h3><p class="coach-role">Spin, mobility &amp; recovery</p><p>Physical therapy grad who makes stretching feel like a reward, not a punishment.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- VISIT + TRIAL -->
+  <section class="visit" id="visit">
+    <div class="section-head">
+      <p class="section-kicker reveal">Visit us</p>
+      <h2 class="section-title reveal">Second floor, sa may highway.</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card reveal">
+        <h3>Gym hours</h3>
+        <ul class="hours">
+          <li><span>Monday – Friday</span><span>5:00 AM – 11:00 PM</span></li>
+          <li><span>Saturday</span><span>6:00 AM – 10:00 PM</span></li>
+          <li><span>Sunday</span><span>7:00 AM – 7:00 PM</span></li>
+          <li><span>Holidays</span><span>7:00 AM – 3:00 PM</span></li>
+        </ul>
+        <p class="visit-note">Busiest 6–8 PM on weekdays. Want the squat rack to yourself? Try 10 AM–4 PM.</p>
+      </div>
+      <div class="visit-card reveal">
+        <h3>Find us</h3>
+        <dl class="contact">
+          <div><dt>Address</dt><dd>2F Pulse Building, National Highway<br>Brgy. Parian, Calamba City, Laguna</dd></div>
+          <div><dt>Landmark</dt><dd>Near the Parian jeepney terminal</dd></div>
+          <div><dt>Phone / Viber</dt><dd><a href="tel:+639175550188">0917 555 0188</a></dd></div>
+          <div><dt>Facebook</dt><dd>Iron Pulse Fitness Calamba</dd></div>
+          <div><dt>Parking</dt><dd>Free for members, 20 slots</dd></div>
+        </dl>
+      </div>
+      <div class="trial reveal" id="trial">
+        <p class="trial-kicker">Free 3-day trial</p>
+        <h3>Your first rep is on us.</h3>
+        <p>Message or call to book your trial. Bring rubber shoes, a water bottle and a valid ID. We'll handle the rest.</p>
+        <a href="tel:+639175550188" class="btn btn-dark">Call to Book</a>
+        <p class="trial-fine">Ages 16 and up. Minors need a parent's signed waiver.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">Iron <b>Pulse</b> Fitness</div>
+    <p class="footer-tag">Train hard. Recover smart. Ulit bukas.</p>
+    <div class="footer-copy">© 2026 Iron Pulse Fitness Calamba · A JCMD Sample Site</div>
+    <div class="footer-credit">Website by <a href="../../index.html">JCMD</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

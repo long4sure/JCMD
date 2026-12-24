@@ -30,17 +30,20 @@ document.querySelectorAll('.reveal,.reveal-s').forEach((el, i) => {
   obs.observe(el);
 });
 
-// booking form
+// booking form (demo: validates in the browser, sends nothing anywhere)
 const bForm = document.getElementById('booking-form');
 const bStatus = document.getElementById('br-status');
 const bSubmit = document.getElementById('br-submit');
 if (bForm) {
-  bForm.addEventListener('submit', async e => {
+  bForm.addEventListener('submit', e => {
     e.preventDefault();
+    bStatus.textContent = '';
+    bStatus.className = 'form-status';
     const name = document.getElementById('br-name').value.trim();
     const email = document.getElementById('br-email-f').value.trim();
     const type = document.getElementById('br-type').value;
-    if (!name || !email || !type) {
+    const msg = document.getElementById('br-msg').value.trim();
+    if (!name || !email || !type || !msg) {
       bStatus.textContent = 'Please fill in all required fields.';
       bStatus.className = 'form-status error';
       return;
@@ -50,28 +53,16 @@ if (bForm) {
       bStatus.className = 'form-status error';
       return;
     }
-    document.getElementById('br-email').value = email;
+    // Simulate a short send so the button state feels real; nothing leaves the browser.
     bSubmit.disabled = true;
     bSubmit.textContent = 'Sending…';
-    try {
-      const res = await fetch(bForm.action, {
-        method: 'POST',
-        body: new FormData(bForm),
-        headers: { Accept: 'application/json' }
-      });
-      if (res.ok) {
-        bStatus.textContent = "Message sent! I'll hit you back soon.";
-        bStatus.className = 'form-status success';
-        bForm.reset();
-      } else {
-        bStatus.textContent = 'Something went wrong. Try messaging me on Facebook.';
-        bStatus.className = 'form-status error';
-      }
-    } catch {
-      bStatus.textContent = 'Could not send. Please try again.';
-      bStatus.className = 'form-status error';
-    }
-    bSubmit.disabled = false;
-    bSubmit.textContent = 'Send It →';
+    setTimeout(() => {
+      const first = name.split(/\s+/)[0];
+      bStatus.textContent = `Thanks, ${first}! This is a demo booking form, so nothing was sent. On a real artist site, this would reach the booking team.`;
+      bStatus.className = 'form-status success';
+      bForm.reset();
+      bSubmit.disabled = false;
+      bSubmit.textContent = 'Send It →';
+    }, 700);
   });
 }
