@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-25
+
 ### Added
 - `templates/bright-smile/`: a new website template for "Bright Smile Dental Clinic", a fictional family dental clinic in Calamba, Laguna. It follows the same structure as the other templates (the JCMD sample-site banner, footer credit, `index.html`, `style.css` and `script.js`) and covers the clean, calm, trustworthy end of the set. The palette is white and airy blue-white with a calm medical teal, deep teal-navy text and a soft coral accent, set in Lexend and Public Sans.
   - A hand-drawn SVG hero of a shining tooth with twinkling sparkles, a "Next available" appointment card and a "Sterilized" badge, under the headline "Gentle dental care, walang kaba."
